@@ -1,11 +1,11 @@
 {
   "$schema": "./apartment-layout.schema.json",
   "project": "MY REAL HOME — Level 01",
-  "version": "0.1.0-phase2-v5-plan02-correction",
-  "status": "phase-2-layout-revision-awaiting-user-approval",
+  "version": "0.1.0-phase2-v6-3d-reference",
+  "status": "phase-2-v6-layout-awaiting-user-approval",
   "units": "metres",
   "coordinateSystem": {
-    "note": "Blockout v4 uses FLOORPLAN-20261222-02.jpg. Origin NW Living Room; x east, z south, y up. All sketched dimensions are estimates; unknown values remain null.",
+    "note": "Blockout v6 uses the user-provided 3D top view (`references/floor-plan/APARTMENT-3D-01-TOP.jpg`) with angled screenshots as cross-checks. Origin NW Living Room; x east, z south, y up. Screenshot-derived offsets are blockout estimates; unknown measured dimensions remain null.",
     "origin": null,
     "up": null
   },
@@ -14,7 +14,7 @@
     "wallThickness": null,
     "defaultCeilingHeight": null,
     "floorLevels": [],
-    "floorPlan": "references/floor-plan/FLOORPLAN-20261222-02.jpg",
+    "floorPlan": "references/floor-plan/APARTMENT-3D-01-TOP.jpg",
     "walkthroughVideo": "references/videos/VID-20261222-ENT-LIV-01.mp4",
     "entranceCaptureZone": {
       "note": "CONFIRMED by Batch 1 photos + user 2026-12-22: black/dark-brown entrance door with brown brick-tile cladding on the jamb; cream/off-white walls; beige marble-effect large-format tile floor (same as hallway/living room); exposed white pipes high on walls; recessed ceiling spotlights; black fabric 6-tier shoe rack + laundry basket; framed black/white Arabic calligraphy art on pillar; two identical light-wood/white-frame doors with black top glass panel (north = Shower, south = Main Bathroom per plan 02); grey door = BEDROOM 2 (user-confirmed); open doorway = BEDROOM 1, pink room (user-confirmed); arched opening (no door leaf) into the Living Room.",
@@ -49,8 +49,8 @@
         "status": "received-2026-12-22"
       }
     },
-    "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the latest user-provided floor plan; inferred blockout coordinates are labeled estimates.",
-    "floorPlanStatus": "Plan 02 rebuilt as blockout v5; revised plan awaiting user re-approval. Dimensions remain estimates; tape check pending.",
+    "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the latest user-provided floor plan; inferred blockout coordinates are labeled estimates. The 3D reference screenshots are cataloged under references/floor-plan/APARTMENT-3D-*.jpg and govern topology; the attached Markdown file governs room names only.",
+    "floorPlanStatus": "Rebuilt as Phase 2 v6 from user 3D top/angle screenshots; dimensions remain estimates, tape check pending.",
     "peopleAsObjects": true,
     "peopleNote": "User decision 2026-12-22: people appearing in reference photos are represented as static objects (scene dressing, same positions/poses as photos) — not playable characters, no animation."
   },
@@ -227,7 +227,7 @@
         "Other side dimension? Tape check needed.",
         "Photos needed (Batch 4)."
       ],
-      "dimensionNotes": "Sketch labels 3 m on one side only; estimated. Other side is unknown. Current 3.5 m north-south extent is blockout-only, inferred from plan 02 proportions and not measured."
+      "dimensionNotes": "Sketch labels 3 m on one side only; estimated. Other side remains unknown. 4 m north-south extent in v6 is a blockout-only estimate from the 3D reference, not measured."
     },
     {
       "id": "bathroom",
@@ -370,7 +370,7 @@
     }
   ],
   "blockout": {
-    "status": "phase-2-v5-rebuilt-from-floorplan-20261222-02-estimated",
+    "status": "phase-2-v6-rebuilt-from-apartment-3d-reference-estimates",
     "coordinateSystem": {
       "origin": "NW corner of Living Room",
       "x": "east (metres)",
@@ -386,7 +386,7 @@
     "windowWidth": 1.4,
     "windowHeight": 1.4,
     "windowSill": 0.9,
-    "notes": "Rebuilt against FLOORPLAN-20261222-02.jpg. The Living Room boundary is a single oblique wall from (8,0) to (6,4), with the only Living Room entrance arch in that wall; no other Living Room door/opening. Room arrangement follows the drawing: Living Room northwest; Bedroom 1 south of it; Shower north of Bathroom in the northeast; Bedroom 2 south-central; Kitchen east of Bedroom 2 with its north edge north of Bedroom 2; hallway connects all. Entrance is at the north edge of the Hallway. Bedroom 1 and Kitchen openings are doorless; Bedroom 2 uses the grey door; wet rooms have separate wood doors. Windows: west Living Room wall, south walls of Bedroom 1, Bedroom 2, and Kitchen. Sketch dimensions are estimates, not measured. Unmarked room extents and exact opening offsets are blockout-only estimates. The Shower entrance is user-set to 1.2 m; other door widths use default. Tape check pending.",
+    "notes": "v6 rebuilt from user-provided 3D screenshots. Top-view room order: Living Room northwest; Bedroom 1 directly south; Bedroom 2 south-central; Kitchen east of Bedroom 2 and directly below the wet rooms; Shower north of Bathroom; Entrance opens into the central stepped Hallway. The Living Room is mostly rectangular; its east wall is straight for the north/long section and turns into a short oblique southeast corner segment containing its one and only entry arch. Hallway is a stepped central connector; Bedroom 1 and Kitchen use doorless openings; Bedroom 2 has grey door; Shower and Bathroom have separate west-side doors. Living Room window on west wall; windows along south walls of Bedroom 1, Bedroom 2, Kitchen. Known room sizes remain sketch estimates; unlabeled extents and wall offsets are provisional blockout estimates only. Shower doorway 1.2m is user-selected. Tape-measured dimensions remain pending.",
     "rooms": [
       {
         "id": "living-room",
@@ -400,7 +400,11 @@
             0
           ],
           [
-            6,
+            8,
+            3.2
+          ],
+          [
+            7.2,
             4
           ],
           [
@@ -420,8 +424,12 @@
         "id": "hallway",
         "poly": [
           [
-            6,
+            7.2,
             4
+          ],
+          [
+            8,
+            3.2
           ],
           [
             8,
@@ -436,16 +444,8 @@
             4
           ],
           [
-            11.5,
-            4
-          ],
-          [
-            11.5,
-            4.5
-          ],
-          [
             8.5,
-            4.5
+            4
           ],
           [
             8.5,
@@ -454,6 +454,10 @@
           [
             6,
             6
+          ],
+          [
+            6,
+            4
           ]
         ]
       },
@@ -481,7 +485,7 @@
       {
         "id": "kitchen",
         "x0": 8.5,
-        "z0": 4.5,
+        "z0": 4,
         "x1": 11.5,
         "z1": 8
       }
@@ -528,13 +532,20 @@
         ]
       },
       {
+        "axis": "z",
+        "fixed": 8,
+        "from": 0,
+        "to": 3.2,
+        "openings": []
+      },
+      {
         "axis": "diag",
         "from": [
           8,
-          0
+          3.2
         ],
         "to": [
-          6,
+          7.2,
           4
         ],
         "openings": [
@@ -549,7 +560,7 @@
         "axis": "z",
         "fixed": 4,
         "from": 0,
-        "to": 6,
+        "to": 7.2,
         "openings": []
       },
       {
@@ -617,7 +628,7 @@
       },
       {
         "axis": "z",
-        "fixed": 4.5,
+        "fixed": 4,
         "from": 8.5,
         "to": 11.5,
         "openings": [
@@ -674,7 +685,7 @@
       {
         "axis": "x",
         "fixed": 8.5,
-        "from": 4.5,
+        "from": 4,
         "to": 8,
         "openings": []
       }

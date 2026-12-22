@@ -1,7 +1,7 @@
 # MY REAL HOME — Level 01
 
-**Status: Revised Phase 2 blockout v5 — awaiting your re-approval.**
-The geometry is being aligned to `references/floor-plan/FLOORPLAN-20261222-02.jpg`.
+**Status: Phase 2 blockout v6 rebuilt from your 3D screenshots — awaiting review.**
+The current blockout follows the top/angle views in `references/floor-plan/APARTMENT-3D-*.jpg`.
 Phase 3's first-pass Entrance/Hallway and Living Room furnishings remain in the scene;
 other rooms stay empty until their photographs arrive. All sketch-derived dimensions
 remain estimates, not tape measurements.
@@ -22,7 +22,7 @@ same scene with a touch control layer and lower presets — not a reduced scene.
 
 ## Next steps
 
-1. **Review the revised live preview** against `references/floor-plan/FLOORPLAN-20261222-02.jpg`. This version restores one full oblique Living Room boundary (with one arch opening) and aligns the room order/openings to plan 02; Phase 2 re-approval is pending.
+1. **Review the revised live preview** against `references/floor-plan/APARTMENT-3D-01-TOP.jpg` and its four angled views. This version rebuilds the mostly rectangular Living Room with a short angled southeast entry, the stepped Hallway, and the room adjacencies shown in your model; approval is pending.
 2. When ready, upload **Batch 2: Bedroom 1** photographs using [`docs/02_PHOTO_GUIDE.md`](docs/02_PHOTO_GUIDE.md).
 3. Tape measurements and ceiling heights remain helpful for replacing estimated blockout values; see [`docs/03_MEASUREMENT_GUIDE.md`](docs/03_MEASUREMENT_GUIDE.md).
 
@@ -67,7 +67,7 @@ Track progress in [`docs/05_REFERENCE_CATALOG.md`](docs/05_REFERENCE_CATALOG.md)
 | Phase | Name | Status |
 |---|---|---|
 | 1 | Information collection | Batch 1 logged; tape measurements still pending |
-| 2 | Architectural blockout | **Revised v4 from plan 02 — awaiting re-approval** |
+| 2 | Architectural blockout | **v6 rebuilt from user 3D screenshots — awaiting review** |
 | 3 | Environment modeling | Entrance/Hallway + Living Room first pass built; remaining rooms await photos and blockout re-approval |
 | 4 | Materials & lighting | Not started |
 | 5 | Gameplay (Walk / Free-Fly) | Not started |

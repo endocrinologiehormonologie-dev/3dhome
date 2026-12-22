@@ -1,5 +1,5 @@
 // Phase 3 — Entrance / Hallway furnishing from Batch 1 photos.
-// Plan 02 hallway narrows south: Bedroom 2 begins at z=6; Kitchen begins at z=4.5.
+// 3D reference v6: central stepped hallway; Kitchen starts at z=4, Bedroom 2 at z=6.
 import * as THREE from 'three';
 import { shoeRack, stoolWithLuggage, calligraphyArt, wallLight, pipeRun, brickTex } from '../furniture.js';
 

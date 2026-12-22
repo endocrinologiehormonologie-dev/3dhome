@@ -1,5 +1,5 @@
 // Phase 3 — Living Room furnishing from Batch 1 photos.
-// Plan 02 outline: one full oblique east boundary from (8,0) to (6,4); the sole Hallway entry is an arch in that wall.
+// 3D reference v6: mostly rectangular room; east wall turns into a short oblique southeast corner with the sole Hallway arch.
 // Positions are ESTIMATES from photos.
 import * as THREE from 'three';
 import {
@@ -40,10 +40,9 @@ export function buildLivingRoom(scene) {
   add(officeChair(), 5.75, 0, 2.85, Math.PI);
   add(person({ pose: 'chair', shirt: 0x151515, pants: 0x151515 }), 5.75, 0, 2.85, Math.PI);
 
-  // grey-covered sofa along the full oblique wall, positioned away from its only entry arch
-  const diagAngle = Math.atan2(-4, -2); // direction (8,0) -> (6,4)
-  add(sofa({ length: 2.2 }), 6.55, 0, 2.1, diagAngle);
-  coll(6.55, 2.1, 1.1, 0.5);
+  // grey-covered sofa along the straight east wall; keep clear of the southeast arch
+  add(sofa({ length: 2.2 }), 7.55, 0, 1.35, -Math.PI / 2);
+  coll(7.55, 1.35, 0.5, 1.1);
 
   // electric heater + projector on the floor
   add(heater(), 5.3, 0, 2.85);
