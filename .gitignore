@@ -1,0 +1,18 @@
+# Build outputs / generated files (never committed)
+
+node_modules/
+dist/
+build/*
+!build/.gitkeep
+*.exe
+*.apk
+*.aab
+*.pdb
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NOTE: references/ (photographs) ARE source-of-truth project files — do not ignore them.

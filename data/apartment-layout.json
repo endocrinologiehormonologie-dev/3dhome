@@ -1,0 +1,155 @@
+{
+  "$schema": "./apartment-layout.schema.json",
+  "project": "MY REAL HOME — Level 01",
+  "version": "0.1.0-phase1-schema-only",
+  "status": "awaiting-photographs",
+  "units": "metres",
+  "coordinateSystem": {
+    "note": "Origin, axes, and handedness are TBD and will be fixed when the floor plan is transcribed. Do not build geometry from this file yet.",
+    "origin": null,
+    "up": null
+  },
+  "global": {
+    "apartmentEntrance": null,
+    "wallThickness": null,
+    "defaultCeilingHeight": null,
+    "floorLevels": [],
+    "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan."
+  },
+  "rooms": [
+    {
+      "id": "living-room",
+      "name": "Living Room",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Which room(s) does it connect to, and via which doors?",
+        "Window orientation (street / courtyard)?"
+      ]
+    },
+    {
+      "id": "bedroom-01",
+      "name": "Bedroom 1",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Entry door from hallway or another room?",
+        "Window count / orientation?"
+      ]
+    },
+    {
+      "id": "bedroom-02",
+      "name": "Bedroom 2",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Entry door from hallway or another room?",
+        "Window count / orientation?"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Entry from hallway or living room?",
+        "Window over sink? Gas or electric hob?"
+      ]
+    },
+    {
+      "id": "bathroom",
+      "name": "Main Bathroom",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Door swing / clearance?",
+        "Window or extractor vent only?"
+      ]
+    },
+    {
+      "id": "shower-room",
+      "name": "Shower Room",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Separate room, or shower within the main bathroom?",
+        "Glass partition present? Tray or wet-room floor?"
+      ]
+    },
+    {
+      "id": "hallway",
+      "name": "Hallway",
+      "dimensions": { "length": null, "width": null },
+      "ceilingHeight": null,
+      "floor": { "material": null, "colour": null },
+      "walls": { "colour": null, "finish": null },
+      "skirtingHeight": null,
+      "connections": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Length / width?",
+        "Which doors open into it, from which side?",
+        "Any storage niche / wardrobe in the hallway?"
+      ]
+    }
+  ]
+}
