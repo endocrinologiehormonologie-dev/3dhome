@@ -40,7 +40,23 @@ scene.add(sun);
 
 const data = await fetch('/data/apartment-layout.json').then((r) => r.json());
 const plan = data.blockout;
-const { colliders, roomById } = buildBlockout(scene, plan);
+const { colliders } = buildBlockout(scene, plan);
+
+function pointInPoly(x, z, poly) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const [xi, zi] = poly[i], [xj, zj] = poly[j];
+    if ((zi > z) !== (zj > z) && x < ((xj - xi) * (z - zi)) / (zj - zi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function roomAt(x, z) {
+  for (const r of plan.rooms) {
+    if (r.poly ? pointInPoly(x, z, r.poly)
+               : x >= r.x0 && x <= r.x1 && z >= r.z0 && z <= r.z1) return r.id;
+  }
+  return null;
+}
 
 // warm ceiling light per room (blockout default: lights on)
 for (const r of plan.rooms) {

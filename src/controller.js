@@ -56,7 +56,15 @@ export class FirstPersonController {
 
   _collides(x, z, radius = 0.35) {
     for (const c of this.colliders) {
-      if (x > c.minX - radius && x < c.maxX + radius && z > c.minZ - radius && z < c.maxZ + radius) return true;
+      if (c.kind === 'obb') {
+        // transform point into the diagonal wall's local frame
+        const dx = x - c.cx, dz = z - c.cz;
+        const lx = dx * Math.cos(c.angle) + dz * Math.sin(c.angle);
+        const lz = -dx * Math.sin(c.angle) + dz * Math.cos(c.angle);
+        if (Math.abs(lx) < c.hl + radius && Math.abs(lz) < c.ht + radius) return true;
+      } else if (x > c.minX - radius && x < c.maxX + radius && z > c.minZ - radius && z < c.maxZ + radius) {
+        return true;
+      }
     }
     return false;
   }

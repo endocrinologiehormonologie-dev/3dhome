@@ -52,7 +52,7 @@ objects (scene dressing) in the 3D scene, not playable characters.
 - **Location / connections:** ✅ Confirmed: long room, connects to the hallway
   only via an **arched opening (no door leaf)** — leopard-print fabric is
   currently draped over it. No ordinary door to a bedroom was visible.
-**Dimensions:** 8 m × 3 m from sketch — user-confirmed 2026-12-22 that the
+**Dimensions:** 8 m × **4 m** (width corrected 2026-12-22) from sketch — user-confirmed that the
 numbers are room width/length (not window sizes). **ESTIMATED, not measured** —
 tape check + ceiling height still pending.
 - **Architecture:** Cream/off-white walls; white ceiling with recessed spotlights
@@ -76,8 +76,8 @@ tape check + ceiling height still pending.
 **Location / connections:** ✅ Confirmed by user: **Bedroom 1 = the pink room**,
 next to the Living Room, entered through the open doorway in the hallway
 photos (door already open).
-- **Dimensions:** 6 m × 3 m from sketch (user-confirmed: room width/length).
-  **ESTIMATED, not measured.** Tape check pending.
+- **Dimensions:** 6 m × **4 m** (width corrected 2026-12-22) from sketch
+  (user-confirmed: room width/length). **ESTIMATED, not measured.** Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture:** Unknown. (Bed, mattress, pillows, blankets, wardrobe, bedside tables, lighting.)
 - **Materials / colours:** Unknown.
