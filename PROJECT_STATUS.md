@@ -32,7 +32,10 @@ question in the reference catalog — not assumed.
 - [x] Floor-plan request written
 - [x] Room-by-room reference catalog created
 - [x] Layout data schema created (all dimensions `null`)
-- [ ] Batch 1 received: Entrance + Living Room combined, with walkthrough video, floor plan, and panoramic photo(s)
+- [x] Batch 1 received: Entrance + Living Room combined, with walkthrough video, floor plan, and panoramic photo(s) (2026-12-22, 22 files)
+- [x] Files renamed to convention, duplicate removed, catalog + layout updated
+- [ ] Floor-plan transcription approved by user
+- [ ] Living Room / hallway measurements received
 - [ ] Floor plan / hand-drawn layout received
 - [ ] First measurements received
 - [ ] Catalog updated from Batch 1; open questions listed for the user

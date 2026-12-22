@@ -1,6 +1,6 @@
 {
   "$schema": "./apartment-layout.schema.json",
-  "project": "MY REAL HOME — Level 01",
+  "project": "MY REAL HOME \u2014 Level 01",
   "version": "0.1.0-phase1-schema-only",
   "status": "awaiting-photographs",
   "units": "metres",
@@ -14,50 +14,131 @@
     "wallThickness": null,
     "defaultCeilingHeight": null,
     "floorLevels": [],
-    "floorPlan": null,
-    "walkthroughVideo": null,
+    "floorPlan": "references/floor-plan/FLOORPLAN-20261222-01.jpg",
+    "walkthroughVideo": "references/videos/VID-20261222-ENT-LIV-01.mp4",
     "entranceCaptureZone": {
-      "note": "Entrance / entry-door capture zone, surveyed together with the Living Room in Batch 1. Whether it is a separate foyer, or opens directly into the Living Room / Hallway, is unknown until the floor plan and Batch 1 photos arrive.",
-      "photos": [],
-      "panoramas": [],
-      "video": null
+      "note": "CONFIRMED by Batch 1 photos: black/dark-brown entrance door with brown brick-tile cladding on the jamb; cream/off-white walls; beige marble-effect large-format tile floor (same as hallway/living room); exposed white pipes high on walls; recessed ceiling spotlights; black fabric 6-tier shoe rack + laundry basket; framed black/white Arabic calligraphy art on pillar; two identical light-wood/white-frame doors with black top glass panel (toilet + shower \u2014 which is which: UNCONFIRMED); one grey door (room unknown); one open doorway into a pink-walled room with bed + office chair (bedroom 1 or 2: UNCONFIRMED); arched opening (no door leaf) into the Living Room.",
+      "photos": [
+        "references/entrance/ENT-20261222-DOOR-01.jpg",
+        "references/entrance/ENT-20261222-ARCH-01.jpg",
+        "references/entrance/ENT-20261222-HALL-01.jpg",
+        "references/entrance/ENT-20261222-HALL-02.jpg",
+        "references/entrance/ENT-20261222-HALL-03.jpg",
+        "references/entrance/ENT-20261222-DOOR-02.jpg",
+        "references/entrance/ENT-20261222-DOORS-01.jpg",
+        "references/entrance/ENT-20261222-DOOR-03.jpg",
+        "references/entrance/ENT-20261222-ARCH-02.jpg"
+      ],
+      "panoramas": [
+        "references/panoramas/LIV-20261222-PAN-01.jpg"
+      ],
+      "video": "references/videos/VID-20261222-ENT-LIV-01.mp4"
     },
     "intake": {
       "batch1": {
-        "rooms": ["entrance", "living-room"],
-        "includes": ["photos", "walkthrough-video", "floor-plan", "panoramas"],
-        "status": "planned"
+        "rooms": [
+          "entrance",
+          "living-room"
+        ],
+        "includes": [
+          "photos",
+          "walkthrough-video",
+          "floor-plan",
+          "panoramas"
+        ],
+        "status": "received-2026-12-22"
       }
     },
-    "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan."
+    "notes": "Every null below means UNKNOWN \u2014 not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan.",
+    "floorPlanStatus": "hand-drawn sketch, transcribed in docs/FLOOR_PLAN_TRANSCRIPTION.md \u2014 all numbers UNVERIFIED"
   },
   "rooms": [
     {
       "id": "living-room",
       "name": "Living Room",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": 8.0,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": "ceramic tile, beige marble-effect, large format",
+        "colour": "beige"
+      },
+      "walls": {
+        "colour": "cream / off-white",
+        "finish": "painted plaster"
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "arched opening (no door leaf)",
+          "confirmed": true
+        }
+      ],
       "doors": [],
-      "windows": [],
-      "furniture": [],
-      "lighting": [],
-      "photos": [],
+      "windows": [
+        {
+          "wall": "short end wall (window end)",
+          "frame": "beige / aluminium",
+          "curtain": "patterned (London/bus print), one panel on right side",
+          "acUnitBeside": true,
+          "width": null,
+          "height": null,
+          "sillHeight": null,
+          "source": "Batch 1 photos; sizes UNVERIFIED"
+        }
+      ],
+      "furniture": [
+        "floor mattress, blue bedding with white floral blanket (along left wall)",
+        "red mattress/bed at window end",
+        "low solid-wood coffee table (turned legs)",
+        "flat-screen TV on folding table covered with white cloth",
+        "desk with laptop + black office chair",
+        "sofa covered with grey cloth (desk end wall)",
+        "white electric heater/oven",
+        "small projector"
+      ],
+      "lighting": [
+        "recessed ceiling spotlights",
+        "tray / drop ceiling detail along one side"
+      ],
+      "photos": [
+        "references/living-room/LIV-20261222-OPP-01.jpg",
+        "references/living-room/LIV-20261222-C2-01.jpg",
+        "references/living-room/LIV-20261222-C3-01.jpg",
+        "references/living-room/LIV-20261222-C3-02.jpg",
+        "references/living-room/LIV-20261222-ARCH-01.jpg",
+        "references/living-room/LIV-20261222-WIN-01.jpg",
+        "references/living-room/LIV-20261222-WIN-02.jpg",
+        "references/living-room/LIV-20261222-OPP-02.jpg",
+        "references/living-room/LIV-20261222-WALL-01.jpg"
+      ],
       "openQuestions": [
-        "Which room(s) does it connect to, and via which doors?",
-        "Window orientation (street / courtyard)?"
-      ]
+        "Is the sketch \"3 m\" the room width or the window width? Measure length x width + ceiling height (confirm 8 m).",
+        "Living Room window: width x height + sill height?",
+        "Which opening leads to Bedroom 1? No door into a bedroom was visible in the Living Room.",
+        "People/clutter in photos: model rooms empty by default \u2014 confirm OK."
+      ],
+      "dimensionNotes": "Sketch: 8 m long side; \"3 m\" marked on window wall \u2014 AMBIGUOUS (room width or window width?). All UNVERIFIED."
     },
     {
       "id": "bedroom-01",
       "name": "Bedroom 1",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": 6.0,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
       "skirtingHeight": null,
       "connections": [],
       "doors": [],
@@ -66,104 +147,222 @@
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "Entry door from hallway or another room?",
-        "Window count / orientation?"
-      ]
+        "DOOR LOCATION UNKNOWN: not marked clearly in sketch; no door seen from Living Room. Which opening leads here?",
+        "Photos + measurements still needed."
+      ],
+      "dimensionNotes": "Sketch: 6 m on window wall, \"3 m\" on side wall \u2014 both UNVERIFIED, axes to confirm."
     },
     {
       "id": "bedroom-02",
       "name": "Bedroom 2",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": null,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "door",
+          "source": "sketch only \u2014 UNVERIFIED"
+        }
+      ],
       "doors": [],
       "windows": [],
       "furniture": [],
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "Entry door from hallway or another room?",
-        "Window count / orientation?"
-      ]
+        "Confirm: is the pink-walled room (bed + office chair, seen in Batch 1) Bedroom 2?",
+        "Photos + measurements still needed."
+      ],
+      "dimensionNotes": "Sketch: 2.5 m window, \"2 m\" side wall \u2014 both UNVERIFIED."
     },
     {
       "id": "kitchen",
       "name": "Kitchen",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": null,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "door",
+          "source": "sketch only \u2014 UNVERIFIED"
+        }
+      ],
       "doors": [],
       "windows": [],
       "furniture": [],
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "Entry from hallway or living room?",
-        "Window over sink? Gas or electric hob?"
-      ]
+        "Confirm: is the grey door in the hallway the Kitchen?",
+        "Photos + measurements still needed."
+      ],
+      "dimensionNotes": "Sketch: 3 m window wall \u2014 UNVERIFIED."
     },
     {
       "id": "bathroom",
       "name": "Main Bathroom",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": null,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "light-wood door with black glass top",
+          "source": "photos confirm a matching door; which of the two is UNCONFIRMED"
+        }
+      ],
       "doors": [],
       "windows": [],
       "furniture": [],
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "Door swing / clearance?",
-        "Window or extractor vent only?"
-      ]
+        "Which of the two light-wood doors is the Main Bathroom?",
+        "Photos + measurements still needed."
+      ],
+      "dimensionNotes": "Sketch: 2 m wide \u2014 UNVERIFIED."
     },
     {
       "id": "shower-room",
       "name": "Shower Room",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": null,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "light-wood door with black glass top",
+          "source": "photos confirm a matching door; which of the two is UNCONFIRMED"
+        }
+      ],
       "doors": [],
       "windows": [],
       "furniture": [],
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "Separate room, or shower within the main bathroom?",
-        "Glass partition present? Tray or wet-room floor?"
-      ]
+        "Which of the two light-wood doors is the Shower Room?",
+        "Glass partition / tray / wet-room floor? Photos needed."
+      ],
+      "dimensionNotes": "No dimension drawn in sketch."
     },
     {
       "id": "hallway",
       "name": "Hallway",
-      "dimensions": { "length": null, "width": null },
+      "dimensions": {
+        "length": null,
+        "width": null
+      },
       "ceilingHeight": null,
-      "floor": { "material": null, "colour": null },
-      "walls": { "colour": null, "finish": null },
+      "floor": {
+        "material": "ceramic tile, beige marble-effect, large format",
+        "colour": "beige"
+      },
+      "walls": {
+        "colour": "cream / off-white",
+        "finish": "painted plaster"
+      },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "entrance",
+          "via": "apartment entrance door (black, brick-clad jamb)",
+          "confirmed": true
+        },
+        {
+          "to": "living-room",
+          "via": "arched opening (no door leaf)",
+          "confirmed": true
+        },
+        {
+          "to": "bathroom",
+          "via": "light-wood door with black glass top",
+          "confirmed": true
+        },
+        {
+          "to": "shower-room",
+          "via": "light-wood door with black glass top",
+          "confirmed": true
+        },
+        {
+          "to": "bedroom-02",
+          "via": "door (grey door or open doorway \u2014 UNCONFIRMED which)",
+          "confirmed": false
+        },
+        {
+          "to": "kitchen",
+          "via": "door (grey door or open doorway \u2014 UNCONFIRMED which)",
+          "confirmed": false
+        },
+        {
+          "to": "bedroom-01",
+          "via": "UNKNOWN",
+          "confirmed": false
+        }
+      ],
       "doors": [],
       "windows": [],
-      "furniture": [],
+      "furniture": [
+        "black fabric 6-tier shoe rack + laundry basket on top",
+        "framed Arabic calligraphy wall art (black/white)",
+        "stool with luggage"
+      ],
       "lighting": [],
-      "photos": [],
+      "photos": [
+        "references/entrance/ENT-20261222-HALL-01.jpg",
+        "references/entrance/ENT-20261222-HALL-02.jpg",
+        "references/entrance/ENT-20261222-HALL-03.jpg"
+      ],
       "openQuestions": [
-        "Length / width?",
-        "Which doors open into it, from which side?",
-        "Any storage niche / wardrobe in the hallway?"
+        "Hallway length x width + ceiling height?",
+        "Which door leads to Bedroom 1?",
+        "Which opening is Bedroom 2 vs Kitchen?"
       ]
     }
   ]
