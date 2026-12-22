@@ -16,6 +16,8 @@ Single source of truth for received references and unresolved information. **Not
 
 ## Controlling floor plan
 
+The user-provided `references/floor-plan/APARTMENT-IN-3D-ROOM-LIST.md` is also cataloged. It confirms the named room inventory only; it has no spatial layout or measurements. Entrance is modeled as the entry zone of the Hallway rather than a separate room, pending any reference showing a separate enclosed foyer.
+
 `references/floor-plan/FLOORPLAN-20261222-02.jpg` is the controlling drawing. `docs/FLOOR_PLAN_TRANSCRIPTION.md` and `data/apartment-layout.json` contain the current v5 transcription. It places the Living Room at northwest, Bedroom 1 directly south of it, Bedroom 2 south-central, Kitchen east of Bedroom 2, and Shower north of Main Bathroom at northeast. The Hallway connects all rooms. The Living Room has one full oblique east boundary from (8,0) to (6,4), with its single entrance arch in that wall—no second Living Room doorway. The south-side outline is stepped: Kitchen begins north of Bedroom 2 (provisional blockout z=4.5 versus z=6), and the three southern window walls align at z=8. Those offsets are blockout estimates, not measurements. Bedroom 1 and Kitchen openings have no door leaf. Remaining dimensions and unmarked offsets are estimates/unknown pending tape checks and user review.
 
 ## Batch log

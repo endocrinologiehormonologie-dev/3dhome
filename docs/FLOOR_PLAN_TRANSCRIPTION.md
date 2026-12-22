@@ -4,6 +4,10 @@
 **Supersedes for geometry:** the earlier transcription and Phase 2 v2/v3 notes.
 **Status:** revised against the drawing; dimensions remain estimates and final user re-approval is pending.
 
+## 3D reference cross-check
+
+`references/floor-plan/APARTMENT-IN-3D-ROOM-LIST.md` is the user-provided “Apartment in 3D” reference. It lists Living Room, Bedroom 1, Bedroom 2, Kitchen, Hallway, Shower, Bathroom, and Entrance, but contains no drawing, coordinates, dimensions, wall lines, or door/window positions. I use it to verify the room inventory only; it cannot determine geometry. “Entrance” remains the entry door/access zone of the Hallway, not a separate enclosed room, consistent with the entrance photos. The latest hand-drawn plan remains the geometric reference until a 3D image/model with spatial detail is provided.
+
 ## Orientation and interpretation
 
 For the blockout only, the top of the drawing is north (`z = 0`), the bottom is south (increasing `z`), and east is increasing `x`. The sketch is not a measured survey. Room sizes, depths not written on the drawing, hallway widths, and precise opening offsets remain estimates or unknown; the JSON must not present them as measured.
