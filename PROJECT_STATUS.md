@@ -19,8 +19,9 @@
 | 2026-12-22 | Bedroom 1 = pink room (open door); grey door = Bedroom 2 | User-confirmed from Batch 1 photos. |
 | 2026-12-22 | Sketch numbers = room width/length; all **estimates**, not measured | User-confirmed. Tape check pending. |
 | 2026-12-22 | Kitchen: open doorway, no door leaf, next to Shower Room | User-confirmed. |
-| 2026-12-22 | Plan 02 controls the revised topology | Shower north of Bathroom; Bedroom 1 south of Living Room; Kitchen east of Bedroom 2; Living Room east boundary straight then diagonal. Re-approval pending. |
-| 2026-12-22 | Shower doorway widened to 1.2 m | User selected 1.2 m; applies only to Shower entrance. Living Room keeps exactly one entry arch in the oblique wall. |
+| 2026-12-22 | Plan 02 controls the revised topology | Shower north of Bathroom; Bedroom 1 south of Living Room; Kitchen east of Bedroom 2; Living Room has one full oblique boundary with its only entrance arch. Re-approval pending. |
+| 2026-12-22 | Shower doorway widened to 1.2 m | User selected 1.2 m; applies only to Shower entrance. Living Room keeps exactly one entry arch in its oblique wall. |
+| 2026-12-22 | Plan 02 blockout rebuilt as v5 | Restored full diagonal boundary from (8,0) to (6,4); removed the erroneous extra straight wall segment. User re-approval pending. |
 | 2026-12-22 | People in photos appear as static objects | User decision: scene dressing in photo positions, not playable characters. |
 
 ## Phase checklist

@@ -1,7 +1,7 @@
 {
   "$schema": "./apartment-layout.schema.json",
   "project": "MY REAL HOME — Level 01",
-  "version": "0.1.0-phase2-v4-layout-revision",
+  "version": "0.1.0-phase2-v5-plan02-correction",
   "status": "phase-2-layout-revision-awaiting-user-approval",
   "units": "metres",
   "coordinateSystem": {
@@ -50,7 +50,7 @@
       }
     },
     "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the latest user-provided floor plan; inferred blockout coordinates are labeled estimates.",
-    "floorPlanStatus": "Floor plan 02 reviewed and used for revised Phase 2 v4 topology; sketch dimensions are ESTIMATES, tape check pending.",
+    "floorPlanStatus": "Plan 02 rebuilt as blockout v5; revised plan awaiting user re-approval. Dimensions remain estimates; tape check pending.",
     "peopleAsObjects": true,
     "peopleNote": "User decision 2026-12-22: people appearing in reference photos are represented as static objects (scene dressing, same positions/poses as photos) — not playable characters, no animation."
   },
@@ -370,7 +370,7 @@
     }
   ],
   "blockout": {
-    "status": "phase-2-v4-revised-to-floorplan-20261222-02-estimated",
+    "status": "phase-2-v5-rebuilt-from-floorplan-20261222-02-estimated",
     "coordinateSystem": {
       "origin": "NW corner of Living Room",
       "x": "east (metres)",
@@ -386,7 +386,7 @@
     "windowWidth": 1.4,
     "windowHeight": 1.4,
     "windowSill": 0.9,
-    "notes": "v4 revised from FLOORPLAN-20261222-02.jpg (2026-12-22). Coordinate frame: north is z=0, south increases z. Plan topology: Living Room NW, Bedroom 1 directly south, Bedroom 2 south-central, Kitchen east of Bedroom 2 and beginning farther north, Shower north of Bathroom at the NE, with the entrance on the north edge of the central Hallway. Living Room east boundary has a north straight segment then a south-east-to-south-west diagonal; the arched opening is in the diagonal. Bedroom 1 and Kitchen use open, door-leaf-free rectangular openings; Bedroom 2 and bath/shower retain their doors. Kitchen depth is a provisional 3.5 m blockout only; sketch dimensions are estimates, not measured. Unspecified hallway geometry and room depths remain blockout estimates; tape check pending. The south room starts are stepped per plan 02: Kitchen at z=4.5, Bedroom 2 at z=6, both estimated from the sketch; all three southern windows align at z=8.",
+    "notes": "Rebuilt against FLOORPLAN-20261222-02.jpg. The Living Room boundary is a single oblique wall from (8,0) to (6,4), with the only Living Room entrance arch in that wall; no other Living Room door/opening. Room arrangement follows the drawing: Living Room northwest; Bedroom 1 south of it; Shower north of Bathroom in the northeast; Bedroom 2 south-central; Kitchen east of Bedroom 2 with its north edge north of Bedroom 2; hallway connects all. Entrance is at the north edge of the Hallway. Bedroom 1 and Kitchen openings are doorless; Bedroom 2 uses the grey door; wet rooms have separate wood doors. Windows: west Living Room wall, south walls of Bedroom 1, Bedroom 2, and Kitchen. Sketch dimensions are estimates, not measured. Unmarked room extents and exact opening offsets are blockout-only estimates. The Shower entrance is user-set to 1.2 m; other door widths use default. Tape check pending.",
     "rooms": [
       {
         "id": "living-room",
@@ -398,10 +398,6 @@
           [
             8,
             0
-          ],
-          [
-            8,
-            1.5
           ],
           [
             6,
@@ -426,10 +422,6 @@
           [
             6,
             4
-          ],
-          [
-            8,
-            1.5
           ],
           [
             8,
@@ -536,17 +528,10 @@
         ]
       },
       {
-        "axis": "z",
-        "fixed": 8,
-        "from": 0,
-        "to": 1.5,
-        "openings": []
-      },
-      {
         "axis": "diag",
         "from": [
           8,
-          1.5
+          0
         ],
         "to": [
           6,
@@ -554,7 +539,7 @@
         ],
         "openings": [
           {
-            "at": 0.72,
+            "at": 0.5,
             "type": "arch",
             "id": "living-room"
           }

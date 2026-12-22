@@ -16,7 +16,7 @@ Single source of truth for received references and unresolved information. **Not
 
 ## Controlling floor plan
 
-`references/floor-plan/FLOORPLAN-20261222-02.jpg` is the controlling drawing. `docs/FLOOR_PLAN_TRANSCRIPTION.md` and `data/apartment-layout.json` contain the current v4 transcription. It places the Living Room at northwest, Bedroom 1 directly south of it, Bedroom 2 south-central, Kitchen east of Bedroom 2, and Shower north of Main Bathroom at northeast. The Hallway connects all rooms. The Living Room's east boundary is straight on its north portion and diagonal farther south; its arch is in the diagonal. The south-side outline is stepped: Kitchen begins farther north (blockout z=4.5), Bedroom 2 begins at z=6, and the three southern window walls align at z=8. These offsets are inferred estimates, not measurements. The bedroom and kitchen openings have no door leaf. Remaining dimensions and unmarked offsets are estimates/unknown pending tape checks and user review.
+`references/floor-plan/FLOORPLAN-20261222-02.jpg` is the controlling drawing. `docs/FLOOR_PLAN_TRANSCRIPTION.md` and `data/apartment-layout.json` contain the current v5 transcription. It places the Living Room at northwest, Bedroom 1 directly south of it, Bedroom 2 south-central, Kitchen east of Bedroom 2, and Shower north of Main Bathroom at northeast. The Hallway connects all rooms. The Living Room has one full oblique east boundary from (8,0) to (6,4), with its single entrance arch in that wall—no second Living Room doorway. The south-side outline is stepped: Kitchen begins north of Bedroom 2 (provisional blockout z=4.5 versus z=6), and the three southern window walls align at z=8. Those offsets are blockout estimates, not measurements. Bedroom 1 and Kitchen openings have no door leaf. Remaining dimensions and unmarked offsets are estimates/unknown pending tape checks and user review.
 
 ## Batch log
 
@@ -38,7 +38,7 @@ Single source of truth for received references and unresolved information. **Not
 ## Living Room
 
 - **Observed:** long room, beige marble-effect tile, cream walls, recessed lights and stepped/tray ceiling; one window on the west wall with London/bus print curtain; AC beside it; red mattress at window end, blue floor mattresses, coffee table, TV on white-cloth folding table, desk/laptop/black office chair, grey-covered sofa, heater, projector, exposed cables.
-- **Plan 02:** northwest; estimated 8 m × 4 m. East boundary: short north straight segment then diagonal segment; arched opening is in the diagonal. One west-wall window.
+- **Plan 02:** northwest; estimated 8 m × 4 m. One full oblique east boundary; its only entrance is the arch in that wall. One west-wall window.
 - **Modeled:** first-pass furniture from Batch 1 photos. All furnishing positions are estimates and require review against the live preview.
 - **Open:** tape dimensions, ceiling height, window size/sill, precise boundary/opening offsets.
 

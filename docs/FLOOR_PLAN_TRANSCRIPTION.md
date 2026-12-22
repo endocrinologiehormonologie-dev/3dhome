@@ -1,4 +1,4 @@
-# Floor Plan Transcription — Plan 02 (v4)
+# Floor Plan Transcription — Plan 02 (v5)
 
 **Current controlling drawing:** `references/floor-plan/FLOORPLAN-20261222-02.jpg`
 **Supersedes for geometry:** the earlier transcription and Phase 2 v2/v3 notes.
@@ -17,7 +17,7 @@ The plan reads as:
 
 ## Geometry represented in `data/apartment-layout.json`
 
-- **Living Room:** estimated 8 m × 4 m; northwest. Its east boundary has a straight north portion, then a diagonal segment running down-left toward its southeast corner. The arched opening is in that diagonal segment. The west wall has one window.
+- **Living Room:** estimated 8 m × 4 m; northwest. Its east boundary is one full oblique wall running from (8,0) to (6,4); the room has exactly one entrance, an arch in that wall. The west wall has one window.
 - **Bedroom 1:** estimated 6 m × 4 m; directly south of Living Room; doorless open doorway on its east side near the north end; one window on its south wall. User-confirmed identity: pink room.
 - **Hallway:** central, connecting the entrance, Living Room arch, Bedroom 1 open doorway, Bedroom 2 grey door, two wet-room doors, and open Kitchen doorway. Its exact dimensions are not specified and remain a blockout estimate.
 - **Bedroom 2:** estimated 2.5 m east-west × 2 m north-south; south-central, west of Kitchen. Its north edge is farther south than the Kitchen's; grey door in that north wall; one south-wall window.
@@ -25,7 +25,7 @@ The plan reads as:
 - **Shower Room:** north of Main Bathroom at the northeast; estimated 2 m wide and 1.5 m deep for blockout only; north/upper wood-and-glass door.
 - **Main Bathroom:** directly south of Shower Room; estimated 2 m wide and 2.5 m deep for blockout only; south/lower wood-and-glass door.
 
-The Kitchen north start (z=4.5), Bedroom 2 north start (z=6), 1.5 m / 2.5 m wet-room depths, and hallway outline are provisional blockout estimates from the sketch—not tape measurements. Bedroom 1, Bedroom 2, and Kitchen south edges are aligned at z=8 in the preview. Please correct any inferred offset that does not match the drawing or actual apartment.
+The Kitchen north start (z=4.5), Bedroom 2 north start (z=6), wet-room depths, and hallway outline are provisional blockout estimates—not tape measurements. Bedroom 1, Bedroom 2, and Kitchen south edges are aligned at z=8 in the preview. The Shower doorway is 1.2 m by user choice, not a measured dimension. Please review the rebuilt geometry against the drawing; approval is still pending.
 
 ## Openings and windows
 
@@ -44,6 +44,7 @@ Opening widths and precise positions are not dimensioned in the sketch and remai
 - Bedroom 1 is the pink room; the grey door is Bedroom 2.
 - Sketch numbers are room dimensions, not window dimensions.
 - Living Room and Bedroom 1 are 4 m wide; those values are estimates, not measurements.
+- Living Room has exactly one entrance: the arch in the single full oblique wall.
 - Kitchen has no door leaf and opens directly to the Hallway.
 - Shower is north/top; Main Bathroom is directly below/south.
 - People visible in reference photos are static scene objects, not playable/animated characters.

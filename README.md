@@ -1,6 +1,6 @@
 # MY REAL HOME — Level 01
 
-**Status: Revised Phase 2 blockout v4 — awaiting your re-approval.**
+**Status: Revised Phase 2 blockout v5 — awaiting your re-approval.**
 The geometry is being aligned to `references/floor-plan/FLOORPLAN-20261222-02.jpg`.
 Phase 3's first-pass Entrance/Hallway and Living Room furnishings remain in the scene;
 other rooms stay empty until their photographs arrive. All sketch-derived dimensions
@@ -22,7 +22,7 @@ same scene with a touch control layer and lower presets — not a reduced scene.
 
 ## Next steps
 
-1. **Review the revised live preview** against `references/floor-plan/FLOORPLAN-20261222-02.jpg`. This version changes the stepped south-side room starts, openings, and Living Room boundary; Phase 2 re-approval is pending.
+1. **Review the revised live preview** against `references/floor-plan/FLOORPLAN-20261222-02.jpg`. This version restores one full oblique Living Room boundary (with one arch opening) and aligns the room order/openings to plan 02; Phase 2 re-approval is pending.
 2. When ready, upload **Batch 2: Bedroom 1** photographs using [`docs/02_PHOTO_GUIDE.md`](docs/02_PHOTO_GUIDE.md).
 3. Tape measurements and ceiling heights remain helpful for replacing estimated blockout values; see [`docs/03_MEASUREMENT_GUIDE.md`](docs/03_MEASUREMENT_GUIDE.md).
 

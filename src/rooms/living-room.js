@@ -1,5 +1,5 @@
 // Phase 3 — Living Room furnishing from Batch 1 photos.
-// Plan 02 outline: north edge to (8,0), straight east wall to (8,1.5), then diagonal to (6,4); all dimensions are estimates.
+// Plan 02 outline: one full oblique east boundary from (8,0) to (6,4); the sole Hallway entry is an arch in that wall.
 // Positions are ESTIMATES from photos.
 import * as THREE from 'three';
 import {
@@ -40,10 +40,10 @@ export function buildLivingRoom(scene) {
   add(officeChair(), 5.75, 0, 2.85, Math.PI);
   add(person({ pose: 'chair', shirt: 0x151515, pants: 0x151515 }), 5.75, 0, 2.85, Math.PI);
 
-  // grey-covered sofa along the diagonal wall segment shown in plan 02
-  const diagAngle = Math.atan2(-2.5, -2); // direction (8,1.5) -> (6,4)
-  add(sofa({ length: 2.2 }), 6.62, 0, 2.85, diagAngle);
-  coll(6.62, 2.85, 1.1, 0.5);
+  // grey-covered sofa along the full oblique wall, positioned away from its only entry arch
+  const diagAngle = Math.atan2(-4, -2); // direction (8,0) -> (6,4)
+  add(sofa({ length: 2.2 }), 6.55, 0, 2.1, diagAngle);
+  coll(6.55, 2.1, 1.1, 0.5);
 
   // electric heater + projector on the floor
   add(heater(), 5.3, 0, 2.85);
