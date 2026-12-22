@@ -33,7 +33,7 @@ The Kitchen north start (z=4.5), Bedroom 2 north start (z=6), 1.5 m / 2.5 m wet-
 - Living Room/Hallway: arched opening in the slanted east boundary of the Living Room.
 - Bedroom 1: open, door-leaf-free doorway on its east wall.
 - Bedroom 2: grey door on its north wall.
-- Shower / Main Bathroom: separate light-wood doors with black top glass on their west-facing hallway wall; Shower north, Bathroom south.
+- Shower / Main Bathroom: separate light-wood doors with black top glass on their west-facing hallway wall; Shower north, Bathroom south. The Shower doorway is set to 1.2 m by user choice for this blockout; its width is not measured.
 - Kitchen: open, door-leaf-free rectangular doorway on its north side from the Hallway.
 - Windows: Living Room west wall; Bedroom 1, Bedroom 2, and Kitchen south walls, as drawn.
 

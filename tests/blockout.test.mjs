@@ -40,6 +40,8 @@ check(findOpening('bedroom-01')?.type === 'open' && !findOpening('bedroom-01')?.
 check(findOpening('kitchen')?.type === 'open' && !findOpening('kitchen')?.leaf, 'Kitchen is a plain open doorway without a leaf');
 check(findOpening('bedroom-02')?.leaf === 'grey', 'Bedroom 2 retains the grey door');
 check(findOpening('shower-room')?.type === 'door' && findOpening('bathroom')?.type === 'door', 'Shower and Bathroom retain separate doors');
+check(findOpening('shower-room')?.width === 1.2 && findOpening('bathroom')?.width === undefined, 'Shower doorway widened to 1.2 m only; other doors keep the default width');
+check(openings.filter(({ op }) => op.id === 'living-room').length === 1 && findOpening('living-room')?.type === 'arch', 'Living Room has exactly one entrance opening: the arch in its oblique wall');
 
 const shower = rooms.get('shower-room'), bath = rooms.get('bathroom');
 check(shower.z0 === 0 && shower.z1 === 1.5 && bath.z0 === 1.5 && bath.z1 === 4, 'Shower is north/top; Bathroom directly south/below');

@@ -62,7 +62,7 @@ Single source of truth for received references and unresolved information. **Not
 
 ## Shower Room
 
-- **Plan 02:** northeast, north/top of Main Bathroom; separate north/upper light-wood door from Hallway. Estimated 2 m wide; 1.5 m depth is blockout-only.
+- **Plan 02:** northeast, north/top of Main Bathroom; separate north/upper light-wood door from Hallway. Estimated 2 m wide; 1.5 m depth is blockout-only. Shower doorway is widened to 1.2 m by user request for the blockout; not tape-measured.
 - **Interior:** no photos received. Do not furnish until Batch 5.
 
 ## Main Bathroom

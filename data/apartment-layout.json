@@ -590,6 +590,7 @@
             "at": 0.75,
             "type": "door",
             "id": "shower-room",
+            "width": 1.2,
             "leaf": "wood"
           }
         ]

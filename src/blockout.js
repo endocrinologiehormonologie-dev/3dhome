@@ -102,7 +102,8 @@ export function buildBlockout(scene, plan) {
   }
 
   // --- walls with openings ---
-  const opWidth = (op) => (op.type === 'arch' ? plan.archWidth : op.type === 'window' ? plan.windowWidth : plan.doorWidth);
+  // Per-opening width overrides the default; used for the wider Shower Room entrance.
+  const opWidth = (op) => op.width ?? (op.type === 'arch' ? plan.archWidth : op.type === 'window' ? plan.windowWidth : plan.doorWidth);
   // `open` is a plain, door-leaf-free doorway. `arch` alone gets the taller arch height.
   const opTop = (op) => (op.type === 'arch' ? plan.archHeight : op.type === 'window' ? plan.windowSill + plan.windowHeight : plan.doorHeight);
 
