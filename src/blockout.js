@@ -103,6 +103,7 @@ export function buildBlockout(scene, plan) {
 
   // --- walls with openings ---
   const opWidth = (op) => (op.type === 'arch' ? plan.archWidth : op.type === 'window' ? plan.windowWidth : plan.doorWidth);
+  // `open` is a plain, door-leaf-free doorway. `arch` alone gets the taller arch height.
   const opTop = (op) => (op.type === 'arch' ? plan.archHeight : op.type === 'window' ? plan.windowSill + plan.windowHeight : plan.doorHeight);
 
   for (const wall of plan.walls) {

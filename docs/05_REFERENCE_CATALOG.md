@@ -1,152 +1,78 @@
 # 05 — Reference Catalog
 
-Single source of truth for what has (and has not) been documented.
-Updated after **every** photo/measurement batch. **Status: `Not received` = not
-yet surveyed — do not model it.**
+Single source of truth for received references and unresolved information. **Not received** means not surveyed: do not furnish or invent room details. Photographs are the primary source for interiors; floor plan 02 governs topology.
 
 ## Summary
 
-| Room | Photos | Measurements | Floor plan | Open questions | Status |
-|---|---|---|---|---|---|
-| Entrance | ✅ Received (9 photos) | Sketch only | ✅ Received | 6 open Qs | ✅ Batch 1 logged |
-| Living Room | ✅ Received (9 photos + panorama + video) | Sketch only | ✅ Received | 4 open Qs | ✅ Batch 1 logged |
-| Bedroom 1 | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 2 (door confirmed) |
-| Bedroom 2 | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 3 (door confirmed) |
-| Kitchen | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 4 (open doorway confirmed) |
-| Main Bathroom | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
-| Shower Room | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
-| Hallway | ✅ Received (6 shots) | Not yet | ✅ Received | 3 open Qs | ✅ Batch 1 logged |
+| Area | Photos / references | Dimensions | Status |
+|---|---|---|---|
+| Entrance + Hallway | 9 entrance photos, 6 hallway/entrance views, panorama, walkthrough video | Unknown; blockout only | Batch 1 received; geometry revised to plan 02, re-approval pending |
+| Living Room | 9 photos, panorama, walkthrough video | 8 m × 4 m, sketch estimate | Furnished first pass; revised room outline pending approval |
+| Bedroom 1 | None | 6 m × 4 m, sketch estimate | Awaiting Batch 2 |
+| Bedroom 2 | None | 2.5 m × 2 m, sketch estimate | Awaiting Batch 3 |
+| Kitchen | None | 3 m on one side only; estimate | Awaiting Batch 4 |
+| Shower Room | None | 2 m wide; depth estimate only | Awaiting Batch 5; north of Bathroom |
+| Main Bathroom | None | 2 m wide; depth estimate only | Awaiting Batch 5; south of Shower |
+
+## Controlling floor plan
+
+`references/floor-plan/FLOORPLAN-20261222-02.jpg` is the controlling drawing. `docs/FLOOR_PLAN_TRANSCRIPTION.md` and `data/apartment-layout.json` contain the current v4 transcription. It places the Living Room at northwest, Bedroom 1 directly south of it, Bedroom 2 south-central, Kitchen east of Bedroom 2, and Shower north of Main Bathroom at northeast. The Hallway connects all rooms. The Living Room's east boundary is straight on its north portion and diagonal farther south; its arch is in the diagonal. The south-side outline is stepped: Kitchen begins farther north (blockout z=4.5), Bedroom 2 begins at z=6, and the three southern window walls align at z=8. These offsets are inferred estimates, not measurements. The bedroom and kitchen openings have no door leaf. Remaining dimensions and unmarked offsets are estimates/unknown pending tape checks and user review.
 
 ## Batch log
 
-| Batch | Date | Content | Catalog updated |
-|---|---|---|---|
-| 1 | 2026-12-22 | Entrance + Living Room (combined) + walkthrough video + floor plan + panoramic photo(s) | ✅ Done — see `docs/FLOOR_PLAN_TRANSCRIPTION.md` |
+| Batch | Content | Status |
+|---|---|---|
+| 1 | Entrance + Living Room, walkthrough video, floor plan, panorama | Received 2026-12-22; geometry revised to plan 02 |
+| 2 | Bedroom 1 | Awaiting |
+| 3 | Bedroom 2 | Awaiting |
+| 4 | Kitchen | Awaiting |
+| 5 | Main Bathroom + Shower Room | Awaiting |
+| 6 | Hallway | Awaiting additional detail / measurements |
 
----
+## Entrance / Hallway
 
-## Entrance
-
-- **Location / connections:** ✅ Confirmed: the black entrance door opens into the
-  hallway/entry area (no separate foyer). From there: arched opening → Living
-  Room, grey door (room unknown), open doorway → pink room (bedroom, unconfirmed),
-  two light-wood doors → toilet + shower.
-- **Dimensions:** Unknown (`null`) — not drawn in sketch, not yet measured.
-- **Architecture:** Black/dark-brown paneled entrance door, brown brick-tile
-  cladding on the jamb; cream/off-white walls; white ceiling, recessed spotlights;
-  exposed white pipes high on walls; beige marble-effect large-format tile floor
-  (same as hallway / Living Room).
-- **Furniture:** Black fabric 6-tier shoe rack + laundry basket on top, stool
-  with luggage, framed black/white Arabic calligraphy art on a pillar.
-- **Materials / colours:** Cream walls, beige marble-effect tiles, brown brick
-  cladding, black door.
-- **Photos received:** 9 (2026-12-22) + panorama + video. See `references/entrance/`.
-**People:** user decision 2026-12-22 — people in photos appear as static
-objects (scene dressing) in the 3D scene, not playable characters.
-
-- **Open questions:** Entrance door width × height / swing? Which door is the
-  toilet vs. the shower? Where is the Kitchen's door? Hallway length × width?
+- **Observed:** dark brown/black paneled entrance door with brown brick-tile surround; cream/off-white walls; beige marble-effect tiles; exposed white pipes; recessed spotlights; black fabric shoe cabinet with basket; stool/folding chair and bags; wall-mounted Arabic notice; framed black calligraphy; two light-wood doors with black top glass; arched opening toward the Living Room.
+- **Plan 02 connections:** north entrance door; Living Room arch; Bedroom 1 open doorway; Bedroom 2 grey door; north Shower door and south Bathroom door on the east side; Kitchen open doorway. Hallway size and exact outline are not dimensioned.
+- **Open:** measurements, exact furniture positions, door swings/clearances, ceiling height. Keep geometry provisional pending review.
 
 ## Living Room
 
-- **Location / connections:** ✅ Confirmed: long room, connects to the hallway
-  only via an **arched opening (no door leaf)** — leopard-print fabric is
-  currently draped over it. No ordinary door to a bedroom was visible.
-**Dimensions:** 8 m × **4 m** (width corrected 2026-12-22) from sketch — user-confirmed that the
-numbers are room width/length (not window sizes). **ESTIMATED, not measured** —
-tape check + ceiling height still pending.
-- **Architecture:** Cream/off-white walls; white ceiling with recessed spotlights
-  and a tray/drop-ceiling detail along one side; beige marble-effect large-format
-  tile floor; **one window** on the short (window) end wall — beige/aluminium
-  frame, patterned curtain (London/bus print), wall-mounted AC unit beside it.
-  Outside view: neighbouring residential buildings.
-- **Furniture:** Floor mattress (blue bedding, white floral blanket) along the
-  left wall; red mattress/bed at the window end; low solid-wood coffee table
-  (turned legs); flat-screen TV on a folding table with a white cloth; desk with
-  laptop + black office chair; sofa covered with a grey cloth; white electric
-  heater/oven; small projector. (People/clutter in photos — model rooms empty.)
-- **Materials / colours:** Cream walls, beige marble-effect tiles, light wood
-  coffee table, dark wood desk.
-- **Photos received:** 9 (2026-12-22) + panorama + video. See `references/living-room/`.
-**Open questions:** Tape check: confirm 8 m × 3 m + ceiling height. Window
-  width × height + sill height?
+- **Observed:** long room, beige marble-effect tile, cream walls, recessed lights and stepped/tray ceiling; one window on the west wall with London/bus print curtain; AC beside it; red mattress at window end, blue floor mattresses, coffee table, TV on white-cloth folding table, desk/laptop/black office chair, grey-covered sofa, heater, projector, exposed cables.
+- **Plan 02:** northwest; estimated 8 m × 4 m. East boundary: short north straight segment then diagonal segment; arched opening is in the diagonal. One west-wall window.
+- **Modeled:** first-pass furniture from Batch 1 photos. All furnishing positions are estimates and require review against the live preview.
+- **Open:** tape dimensions, ceiling height, window size/sill, precise boundary/opening offsets.
 
 ## Bedroom 1
 
-**Location / connections:** ✅ Confirmed by user: **Bedroom 1 = the pink room**,
-next to the Living Room, entered through the open doorway in the hallway
-photos (door already open).
-- **Dimensions:** 6 m × **4 m** (width corrected 2026-12-22) from sketch
-  (user-confirmed: room width/length). **ESTIMATED, not measured.** Tape check pending.
-- **Architecture:** Unknown.
-- **Furniture:** Unknown. (Bed, mattress, pillows, blankets, wardrobe, bedside tables, lighting.)
-- **Materials / colours:** Unknown.
-- **Photos received:** None.
-**Open questions:** Tape check: confirm 6 m × 3 m + ceiling height. Window
-  size + sill height? Photos + furniture details needed (Batch 2).
+- **Identity / connection:** user-confirmed pink room; directly south of Living Room; open doorway (no door leaf) on east side toward Hallway.
+- **Plan size:** estimated 6 m × 4 m. One window on the south edge in plan 02.
+- **Interior:** no room-specific photos received. Do not furnish until Batch 2.
 
 ## Bedroom 2
 
-**Location / connections:** ✅ Confirmed by user: **Bedroom 2 = the grey door**
-in the hallway, next to Bedroom 1's doorway.
-- **Dimensions:** 2.5 m × 2 m from sketch (user-confirmed: room width/length).
-  **ESTIMATED, not measured.** Tape check pending.
-- **Architecture:** Unknown.
-- **Furniture:** Unknown.
-- **Materials / colours:** Unknown.
-- **Photos received:** None.
-**Open questions:** Tape check: confirm 2.5 m × 2 m + ceiling height. Photos +
-  furniture details needed (Batch 3).
+- **Identity / connection:** user-confirmed grey door; south-central, west of Kitchen; door in its north wall from Hallway.
+- **Plan size:** estimated 2.5 m × 2 m. One window on the south edge in plan 02.
+- **Interior:** no room-specific photos received. Do not furnish until Batch 3.
 
 ## Kitchen
 
-**Location / connections:** ✅ Confirmed by user: **no door** — the Kitchen
-opens straight into the hallway through an open doorway, next to the Shower
-Room door.
-- **Dimensions:** 3 m on one side (sketch; ESTIMATED, not measured). Other
-  side unknown. Tape check pending.
-- **Architecture:** Unknown.
-- **Furniture / appliances:** Unknown. (Cabinets, countertop, sink, fridge, stove, tiles.)
-- **Materials / colours:** Unknown.
-- **Photos received:** None.
-**Open questions:** Other side dimension? Window over sink? Gas or electric
-  hob? Photos + measurements needed (Batch 4).
-
-## Main Bathroom
-
-- **Location / connections:** ✅ Hallway, via one of the two identical light-wood
-  doors with a black glass top — which one is unconfirmed.
-**Dimensions:** 2 m wide (sketch; user-confirmed room dimension). Depth
-  unknown. Tape check pending.
-- **Architecture:** Unknown.
-- **Fixtures:** Unknown. (Toilet, washbasin, mirror, tiles, lighting.)
-- **Materials / colours:** Unknown.
-- **Photos received:** None.
-**Open questions:** Door swing / clearance? Window or extractor vent only?
-  Photos + measurements needed (Batch 5).
+- **Connection:** user-confirmed no door leaf; open doorway directly from Hallway. Plan 02 places Kitchen east of Bedroom 2, with the opening on the north side.
+- **Dimensions:** 3 m on one side only, estimated; other side and ceiling height unknown. One south-edge window is drawn.
+- **Interior:** no photos received. Do not furnish until Batch 4.
 
 ## Shower Room
 
-**Location / connections:** ✅ Hallway, via the **north** of the two identical
-light-wood doors with a black glass top (x=9.5 wall) — per the new floor plan
-(FLOORPLAN-20261222-02), the Shower is **on top** (north).
-- **Dimensions:** 2 m wide (sketch; ESTIMATED). Depth 1.5 m blockout estimate.
-- **Architecture:** Unknown. (Shower area, showerhead, floor, walls, glass partition, drainage.)
-- **Materials / colours:** Unknown.
-- **Photos received:** None.
-**Open questions:** Separate room confirmed by sketch; glass partition present?
-  Tray or wet-room floor? Photos + measurements needed (Batch 5).
+- **Plan 02:** northeast, north/top of Main Bathroom; separate north/upper light-wood door from Hallway. Estimated 2 m wide; 1.5 m depth is blockout-only.
+- **Interior:** no photos received. Do not furnish until Batch 5.
 
-## Hallway (Connecting)
+## Main Bathroom
 
-**Location / connections:** ✅ Confirmed: entrance (black door) → hallway →
-  arched opening to Living Room; open doorway → Bedroom 1 (pink room); grey
-  door → Bedroom 2; two wood/glass doors → toilet + shower.
-- **Dimensions:** Unknown (not drawn in sketch, not yet measured).
-- **Architecture:** Cream/off-white walls, white ceiling with recessed
-  spotlights, exposed white pipes high on walls, beige marble-effect tile floor.
-- **Furniture / lighting:** Black fabric 6-tier shoe rack + laundry basket,
-  framed calligraphy art, stool with luggage; recessed ceiling spotlights.
-- **Photos received:** 6 hallway/entrance shots (2026-12-22).
-**Open questions:** Length × width + ceiling height? Where is the Kitchen's
-  door?
+- **Plan 02:** directly south/below Shower Room; separate south/lower light-wood door from Hallway. Estimated 2 m wide; 2.5 m depth is blockout-only.
+- **Interior:** no photos received. Do not furnish until Batch 5.
+
+## Measurement and modeling rules
+
+- All sketch dimensions are **estimated, not measured**. `null` means unknown. Blockout-only dimensions must stay clearly labeled as estimates.
+- Door/window sizes and exact offsets are not measured unless explicitly documented.
+- Do not add architecture or furniture absent from references. Detailed interiors wait for photographs.
+- People in reference photos are represented as static scene dressing only.

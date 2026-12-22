@@ -63,10 +63,13 @@ function roomAt(x, z) {
   return null;
 }
 
-// warm ceiling light per room (blockout default: lights on)
+// warm ceiling light per room (blockout default: lights on); polygon rooms use their bounds.
 for (const r of plan.rooms) {
+  const bounds = r.poly
+    ? r.poly.reduce((b, [x, z]) => ({ minX: Math.min(b.minX, x), maxX: Math.max(b.maxX, x), minZ: Math.min(b.minZ, z), maxZ: Math.max(b.maxZ, z) }), { minX: Infinity, maxX: -Infinity, minZ: Infinity, maxZ: -Infinity })
+    : { minX: r.x0, maxX: r.x1, minZ: r.z0, maxZ: r.z1 };
   const p = new THREE.PointLight(0xffdfae, 14, 9, 1.8);
-  p.position.set((r.x0 + r.x1) / 2, plan.ceilingHeight - 0.25, (r.z0 + r.z1) / 2);
+  p.position.set((bounds.minX + bounds.maxX) / 2, plan.ceilingHeight - 0.25, (bounds.minZ + bounds.maxZ) / 2);
   scene.add(p);
 }
 
@@ -121,11 +124,7 @@ function loop() {
   requestAnimationFrame(loop);
   controller.update(Math.min(clock.getDelta(), 0.05));
   // room indicator
-  let found = null;
-  for (const r of plan.rooms) {
-    if (controller.position.x >= r.x0 && controller.position.x <= r.x1 &&
-        controller.position.z >= r.z0 && controller.position.z <= r.z1) { found = r.id; break; }
-  }
+  const found = roomAt(controller.position.x, controller.position.z);
   if (found !== currentRoom) {
     currentRoom = found;
     if (found) { roomEl.textContent = NAMES[found] || found; roomEl.style.opacity = '1'; setTimeout(() => { roomEl.style.opacity = '0'; }, 2200); }

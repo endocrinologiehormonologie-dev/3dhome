@@ -1,8 +1,10 @@
 # MY REAL HOME — Level 01
 
-**Status: Phase 1 — Apartment Reference Collection (in progress)**
-**No 3D apartment geometry has been built yet.** Nothing is invented. The environment
-will be reconstructed only from your photographs, measurements, and floor plan.
+**Status: Revised Phase 2 blockout v4 — awaiting your re-approval.**
+The geometry is being aligned to `references/floor-plan/FLOORPLAN-20261222-02.jpg`.
+Phase 3's first-pass Entrance/Hallway and Living Room furnishings remain in the scene;
+other rooms stay empty until their photographs arrive. All sketch-derived dimensions
+remain estimates, not tape measurements.
 
 ## Engine decision (summary)
 
@@ -18,17 +20,11 @@ Unreal Engine 5 or Unity later without redoing the survey work.
 PC quality is prioritised (High/Ultra presets, full shadows, PBR); Android gets the
 same scene with a touch control layer and lower presets — not a reduced scene.
 
-## What I need from you first (Phase 1)
+## Next steps
 
-1. **First batch of photographs** — start with the **Living Room** (or whichever room
-   you want first), shot as described in [`docs/02_PHOTO_GUIDE.md`](docs/02_PHOTO_GUIDE.md).
-   Put files in the matching folder under `references/`.
-2. **A simple floor plan or hand-drawn room layout** — see
-   [`docs/04_FLOOR_PLAN_REQUEST.md`](docs/04_FLOOR_PLAN_REQUEST.md).
-   A photo of a hand drawing is fine. This is the single most valuable document
-   for getting door/window connections right.
-3. **Essential measurements** — see [`docs/03_MEASUREMENT_GUIDE.md`](docs/03_MEASUREMENT_GUIDE.md).
-   A tape measure and a notebook are enough. Measure as you photograph.
+1. **Review the revised live preview** against `references/floor-plan/FLOORPLAN-20261222-02.jpg`. This version changes the stepped south-side room starts, openings, and Living Room boundary; Phase 2 re-approval is pending.
+2. When ready, upload **Batch 2: Bedroom 1** photographs using [`docs/02_PHOTO_GUIDE.md`](docs/02_PHOTO_GUIDE.md).
+3. Tape measurements and ceiling heights remain helpful for replacing estimated blockout values; see [`docs/03_MEASUREMENT_GUIDE.md`](docs/03_MEASUREMENT_GUIDE.md).
 
 Track progress in [`docs/05_REFERENCE_CATALOG.md`](docs/05_REFERENCE_CATALOG.md)
 (room-by-room checklist) and [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
@@ -70,9 +66,9 @@ Track progress in [`docs/05_REFERENCE_CATALOG.md`](docs/05_REFERENCE_CATALOG.md)
 
 | Phase | Name | Status |
 |---|---|---|
-| 1 | Information collection | Batch 1 logged + layout confirmed; tape measurements still pending |
-| 2 | Architectural blockout | **Built — awaiting your approval** |
-| 3 | Environment modeling | Blocked on Phase 2 approval |
+| 1 | Information collection | Batch 1 logged; tape measurements still pending |
+| 2 | Architectural blockout | **Revised v4 from plan 02 — awaiting re-approval** |
+| 3 | Environment modeling | Entrance/Hallway + Living Room first pass built; remaining rooms await photos and blockout re-approval |
 | 4 | Materials & lighting | Not started |
 | 5 | Gameplay (Walk / Free-Fly) | Not started |
 | 6 | User interface | Not started |

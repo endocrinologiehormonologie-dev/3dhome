@@ -1,4 +1,4 @@
-// Phase 2 blockout data validation — no rendering needed.
+// Phase 2 v4 layout validation — no rendering needed.
 // Run: npm test
 import { readFileSync } from 'node:fs';
 
@@ -8,11 +8,11 @@ let failures = 0;
 const check = (cond, msg) => { console.log(`${cond ? 'PASS' : 'FAIL'}  ${msg}`); if (!cond) failures++; };
 
 check(!!plan, 'blockout section present');
-const ids = new Set(plan.rooms.map((r) => r.id));
-check(ids.size === 7, `7 rooms defined (got ${ids.size})`);
-for (const r of plan.rooms) {
-  check(r.poly ? r.poly.length >= 3 : r.x1 > r.x0 && r.z1 > r.z0, `${r.id} has positive area`);
-}
+check(plan.status.includes('v4'), 'blockout identifies revised plan v4');
+const rooms = new Map(plan.rooms.map((r) => [r.id, r]));
+check(rooms.size === 7, `7 rooms defined (got ${rooms.size})`);
+for (const r of plan.rooms) check(r.poly ? r.poly.length >= 3 : r.x1 > r.x0 && r.z1 > r.z0, `${r.id} has positive area`);
+
 const rects = plan.rooms.filter((r) => !r.poly);
 for (let i = 0; i < rects.length; i++) {
   for (let j = i + 1; j < rects.length; j++) {
@@ -22,24 +22,34 @@ for (let i = 0; i < rects.length; i++) {
   }
 }
 const openingCount = new Map();
+const openings = [];
 for (const w of plan.walls) {
   for (const op of w.openings) {
-    if (w.axis === 'diag') {
-      check(op.at > 0 && op.at < 1, `diag opening fraction ${op.at} inside oblique wall`);
-    } else {
-      check(op.at > w.from && op.at < w.to, `opening at ${op.at} inside wall ${w.axis}=${w.fixed} [${w.from},${w.to}]`);
-    }
+    if (w.axis === 'diag') check(op.at > 0 && op.at < 1, `diag opening fraction ${op.at} inside oblique wall`);
+    else check(op.at > w.from && op.at < w.to, `opening at ${op.at} inside wall ${w.axis}=${w.fixed} [${w.from},${w.to}]`);
     if (op.id) openingCount.set(op.id, (openingCount.get(op.id) || 0) + 1);
+    openings.push({ wall: w, op });
   }
 }
-const diag = plan.walls.filter((w) => w.axis === 'diag');
-check(diag.length === 1, 'exactly one oblique (diagonal) wall — Living Room / Hallway boundary');
-check(diag[0].from[0] === 8 && diag[0].to[0] === 6 && diag[0].to[1] === 4, 'oblique wall runs (8,0) -> (6,4)');
+const diagonal = plan.walls.filter((w) => w.axis === 'diag');
+check(diagonal.length === 1, 'one diagonal Living Room / Hallway wall segment');
+check(JSON.stringify(diagonal[0]?.from) === JSON.stringify([8, 1.5]) && JSON.stringify(diagonal[0]?.to) === JSON.stringify([6, 4]), 'diagonal follows the south segment shown in plan 02');
+check(plan.walls.some((w) => w.axis === 'z' && w.fixed === 8 && w.from === 0 && w.to === 1.5), 'straight north segment precedes the Living Room diagonal');
+const findOpening = (id) => openings.find(({ op }) => op.id === id)?.op;
+check(findOpening('bedroom-01')?.type === 'open' && !findOpening('bedroom-01')?.leaf, 'Bedroom 1 is a plain open doorway without a leaf');
+check(findOpening('kitchen')?.type === 'open' && !findOpening('kitchen')?.leaf, 'Kitchen is a plain open doorway without a leaf');
+check(findOpening('bedroom-02')?.leaf === 'grey', 'Bedroom 2 retains the grey door');
+check(findOpening('shower-room')?.type === 'door' && findOpening('bathroom')?.type === 'door', 'Shower and Bathroom retain separate doors');
+
+const shower = rooms.get('shower-room'), bath = rooms.get('bathroom');
+check(shower.z0 === 0 && shower.z1 === 1.5 && bath.z0 === 1.5 && bath.z1 === 4, 'Shower is north/top; Bathroom directly south/below');
+check(rooms.get('bedroom-01').z0 === 4 && rooms.get('bedroom-02').z0 === 6 && rooms.get('kitchen').z0 === 4.5 && rooms.get('kitchen').x0 === 8.5, 'stepped south-side room starts follow plan 02');
+check(rooms.get('bedroom-02').z1 === 8 && rooms.get('kitchen').z1 === 8 && rooms.get('bedroom-01').z1 === 8, 'Bedroom 1, Bedroom 2, and Kitchen south edges align');
 const dims = Object.fromEntries(data.rooms.map((r) => [r.id, r.dimensions]));
-check(dims['living-room'].width === 4 && dims['bedroom-01'].width === 4, 'Living Room and Bedroom 1 are 4 m wide');
-for (const id of ['living-room', 'bedroom-01', 'bedroom-02', 'kitchen', 'bathroom', 'shower-room', 'entrance']) {
-  check((openingCount.get(id) || 0) >= 1, `${id} has at least one opening (${openingCount.get(id) || 0})`);
-}
-check(plan.spawn.x >= 6 && plan.spawn.x <= 11.5 && plan.spawn.z >= 4 && plan.spawn.z <= 7, 'spawn is inside the hallway');
+check(dims['living-room'].width === 4 && dims['bedroom-01'].width === 4, 'Living Room and Bedroom 1 retain 4 m estimated widths');
+check(dims.kitchen.length === 3 && dims.kitchen.width === null, 'Kitchen records its one known 3 m side and leaves the other unknown');
+check(dims.bathroom.width === 2 && dims.bathroom.length === null && dims['shower-room'].width === 2 && dims['shower-room'].length === null, 'wet rooms record known 2 m width and retain unknown depths as null');
+for (const id of ['living-room', 'bedroom-01', 'bedroom-02', 'kitchen', 'bathroom', 'shower-room', 'entrance']) check((openingCount.get(id) || 0) >= 1, `${id} has an opening`);
+check(plan.spawn.x >= 8 && plan.spawn.x < 9.5 && plan.spawn.z >= 0 && plan.spawn.z < 4, 'spawn starts inside the north entrance / hallway zone');
 console.log(failures ? `\n${failures} FAILURE(S)` : '\nAll blockout checks passed.');
 process.exit(failures ? 1 : 0);

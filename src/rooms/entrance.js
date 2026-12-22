@@ -1,5 +1,5 @@
 // Phase 3 — Entrance / Hallway furnishing from Batch 1 photos.
-// Hallway polygon: (6,4) (8,0) (9.5,0) (9.5,4) (11.5,4) (11.5,7) (6,7).
+// Plan 02 hallway narrows south: Bedroom 2 begins at z=6; Kitchen begins at z=4.5.
 import * as THREE from 'three';
 import { shoeRack, stoolWithLuggage, calligraphyArt, wallLight, pipeRun, brickTex } from '../furniture.js';
 
@@ -9,15 +9,15 @@ export function buildEntrance(scene) {
   const add = (obj, x, y, z, ry = 0) => { obj.position.set(x, y, z); obj.rotation.y = ry; g.add(obj); return obj; };
 
   // shoe rack against east wall (facing west into the hallway)
-  add(shoeRack(), 11.2, 0, 5.6, -Math.PI / 2);
-  colliders.push({ kind: 'aabb', minX: 11.05, maxX: 11.35, minZ: 5.15, maxZ: 6.05 });
+  add(shoeRack(), 8.28, 0, 5.2, -Math.PI / 2);
+  colliders.push({ kind: 'aabb', minX: 8.1, maxX: 8.45, minZ: 4.75, maxZ: 5.65 });
 
   // calligraphy plaque on east wall, beside the rack
-  add(calligraphyArt(), 11.45, 1.7, 4.4, -Math.PI / 2);
+  add(calligraphyArt(), 10.0, 1.7, 4.45, Math.PI);
 
   // stool + luggage near the Bedroom 2 (grey) door on the south wall
-  add(stoolWithLuggage(), 6.85, 0, 6.25);
-  colliders.push({ kind: 'aabb', minX: 6.55, maxX: 7.15, minZ: 5.95, maxZ: 6.55 });
+  add(stoolWithLuggage(), 7.1, 0, 5.55);
+  colliders.push({ kind: 'aabb', minX: 6.8, maxX: 7.4, minZ: 5.25, maxZ: 5.85 });
 
   // brown brick cladding on the entrance door jamb (north wall, left of door)
   const brick = new THREE.Mesh(
@@ -26,18 +26,18 @@ export function buildEntrance(scene) {
   );
   brick.position.set(8.18, 1.35, 0.05); brick.castShadow = true; g.add(brick);
 
-  // exposed pipes high on the north wall
-  add(pipeRun(3.4), 10.0, 2.5, 0.12);
+  // exposed pipes high on the short east-side hallway return (placement remains approximate)
+  add(pipeRun(1.2), 8.43, 2.5, 5.2, Math.PI / 2);
 
-  // wall light (house-shaped fixture) on the north wall
-  add(wallLight(), 10.6, 2.2, 0.1);
+  // house-shaped wall light on the short east-side hallway return
+  add(wallLight(), 8.43, 2.2, 5.65, -Math.PI / 2);
 
   // paper notice next to the entrance door
   const notice = new THREE.Mesh(
     new THREE.PlaneGeometry(0.4, 0.5),
     new THREE.MeshStandardMaterial({ color: 0xf5f2e8, roughness: 0.95 }),
   );
-  notice.position.set(9.65, 1.55, 0.03); notice.rotation.y = Math.PI; g.add(notice);
+  notice.position.set(8.03, 1.55, 0.55); notice.rotation.y = Math.PI / 2; g.add(notice);
 
   // towel hanging near the shower door (x=9.5 wall, north door — shower is on top per new plan)
   const towel = new THREE.Mesh(
