@@ -32,7 +32,7 @@ question in the reference catalog — not assumed.
 - [x] Floor-plan request written
 - [x] Room-by-room reference catalog created
 - [x] Layout data schema created (all dimensions `null`)
-- [ ] First photo batch received (Living Room recommended)
+- [ ] Batch 1 received: Entrance + Living Room combined, with walkthrough video, floor plan, and panoramic photo(s)
 - [ ] Floor plan / hand-drawn layout received
 - [ ] First measurements received
 - [ ] Catalog updated from Batch 1; open questions listed for the user
@@ -44,3 +44,4 @@ question in the reference catalog — not assumed.
 
 ### Phases 3–8
 Not started. Do not skip ahead: each phase depends on the previous one's approval/data.
+e previous one's approval/data.

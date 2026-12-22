@@ -24,6 +24,19 @@ yet surveyed — do not model it.**
 
 ---
 
+## Entrance
+
+- **Location / connections:** Unknown — entry door into the apartment; whether it
+  opens directly into the Living Room, the Hallway, or a small foyer is unknown.
+- **Dimensions:** Unknown (`null` in layout data).
+- **Architecture:** Unknown. (Entry door, foyer walls/ceiling/floor, steps?)
+- **Furniture:** Unknown.
+- **Materials / colours:** Unknown.
+- **Photos received:** None. (Planned in combined Batch 1 with the Living Room,
+  plus video, floor plan, and panorama.)
+- **Open questions:** Does the entrance open into the Living Room or the Hallway?
+  Is there a separate foyer space? Entrance door size / swing direction?
+
 ## Living Room
 
 - **Location / connections:** Unknown — awaiting floor plan.

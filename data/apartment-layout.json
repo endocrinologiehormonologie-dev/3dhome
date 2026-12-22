@@ -14,6 +14,21 @@
     "wallThickness": null,
     "defaultCeilingHeight": null,
     "floorLevels": [],
+    "floorPlan": null,
+    "walkthroughVideo": null,
+    "entranceCaptureZone": {
+      "note": "Entrance / entry-door capture zone, surveyed together with the Living Room in Batch 1. Whether it is a separate foyer, or opens directly into the Living Room / Hallway, is unknown until the floor plan and Batch 1 photos arrive.",
+      "photos": [],
+      "panoramas": [],
+      "video": null
+    },
+    "intake": {
+      "batch1": {
+        "rooms": ["entrance", "living-room"],
+        "includes": ["photos", "walkthrough-video", "floor-plan", "panoramas"],
+        "status": "planned"
+      }
+    },
     "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan."
   },
   "rooms": [

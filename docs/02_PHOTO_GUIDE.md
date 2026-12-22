@@ -73,13 +73,29 @@ Upload each room's photos into its folder under `references/` (e.g.
 `references/living-room/`), or attach them in chat — either works. Tell me the
 batch number ("Batch 1 — Living Room") so I can log it in the catalog.
 
+## Videos, panoramas, and the floor plan (included in Batch 1)
+
+- **Walkthrough video** → `references/videos/`, named `VID-YYYYMMDD-ROOM-##.mp4`.
+  Slow walk through the entrance and living room, turning 360° in each. Keep it
+  under ~25 MB (GitHub limit is 100 MB/file). Video is the best evidence for
+  spatial relationships and door swing directions.
+- **Panoramic photo(s)** → `references/panoramas/`, named
+  `ROOM-YYYYMMDD-PAN-##.jpg` (e.g. `LIV-20261222-PAN-01.jpg`).
+  One panorama per room is ideal; they help verify room shape and proportions.
+- **Floor plan** → `references/floor-plan/`. Photo/scan of the hand drawing
+  (see `04_FLOOR_PLAN_REQUEST.md`). This is the most important document for
+  getting connections right — please include it with Batch 1 if you have it.
+
 ## Batch order (suggested)
 
-1. **Batch 1:** Living Room + Hallway (establishes the apartment's spine and how rooms connect)
+1. **Batch 1:** Entrance + Living Room **together** — plus walkthrough video,
+   floor plan, and panoramic photo(s) (establishes the entry point and the
+   living room's connection to the rest of the apartment)
 2. **Batch 2:** Bedroom 1
 3. **Batch 3:** Bedroom 2
 4. **Batch 4:** Kitchen
 5. **Batch 5:** Main Bathroom + Shower Room
+6. **Batch 6:** Hallway (if not already covered in Batch 1)
 
 Send one room at a time if you prefer — I will update the catalog after each
 batch and ask only about what is genuinely unclear. Do not wait for perfect
