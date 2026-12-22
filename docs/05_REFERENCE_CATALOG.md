@@ -122,19 +122,20 @@ Room door.
 - **Fixtures:** Unknown. (Toilet, washbasin, mirror, tiles, lighting.)
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-- **Open questions:** Which wood door is it? Door swing / clearance? Window or
-  extractor vent only? Photos + measurements needed (Batch 5).
+**Open questions:** Door swing / clearance? Window or extractor vent only?
+  Photos + measurements needed (Batch 5).
 
 ## Shower Room
 
-- **Location / connections:** ✅ Hallway, via the other identical light-wood door
-  with a black glass top — which one is unconfirmed.
-- **Dimensions:** No dimension drawn in sketch.
+**Location / connections:** ✅ Hallway, via the **north** of the two identical
+light-wood doors with a black glass top (x=9.5 wall) — per the new floor plan
+(FLOORPLAN-20261222-02), the Shower is **on top** (north).
+- **Dimensions:** 2 m wide (sketch; ESTIMATED). Depth 1.5 m blockout estimate.
 - **Architecture:** Unknown. (Shower area, showerhead, floor, walls, glass partition, drainage.)
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-- **Open questions:** Which wood door is it? Separate room confirmed by sketch;
-  glass partition present? Tray or wet-room floor? Photos + measurements needed (Batch 5).
+**Open questions:** Separate room confirmed by sketch; glass partition present?
+  Tray or wet-room floor? Photos + measurements needed (Batch 5).
 
 ## Hallway (Connecting)
 

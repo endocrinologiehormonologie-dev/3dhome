@@ -39,12 +39,12 @@ export function buildEntrance(scene) {
   );
   notice.position.set(9.65, 1.55, 0.03); notice.rotation.y = Math.PI; g.add(notice);
 
-  // towel hanging near the shower door (x=9.5 wall)
+  // towel hanging near the shower door (x=9.5 wall, north door — shower is on top per new plan)
   const towel = new THREE.Mesh(
     new THREE.PlaneGeometry(0.32, 0.55),
     new THREE.MeshStandardMaterial({ color: 0xf0ece2, roughness: 0.95, side: THREE.DoubleSide }),
   );
-  towel.position.set(9.44, 1.5, 2.05); towel.rotation.y = -Math.PI / 2; g.add(towel);
+  towel.position.set(9.44, 1.5, 1.1); towel.rotation.y = -Math.PI / 2; g.add(towel);
 
   scene.add(g);
   return colliders;

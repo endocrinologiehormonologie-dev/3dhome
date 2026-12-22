@@ -1,4 +1,11 @@
-# Floor Plan Transcription — Batch 1 (v2, user-confirmed)
+# Floor Plan Transcription — Batch 1 (v3, user-confirmed)
+
+> **v3 update (2026-12-22):** second hand-drawn plan
+> (`references/floor-plan/FLOORPLAN-20261222-02.jpg`) reviewed. It confirms the
+> oblique Living Room/Hallway wall, entrance door on the north wall, Bedroom 1
+> door on its east wall, Bedroom 2 door on its north wall, and all window
+> positions. One correction applied: **Shower is on top (north), Bathroom
+> below it** — the two wood doors on the hallway's east wall were swapped.
 
 **Source:** `references/floor-plan/FLOORPLAN-20261222-01.jpg`
 **Confirmed by user 2026-12-22:** (1) Bedroom 1 = pink room, open door next to the

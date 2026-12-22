@@ -249,8 +249,8 @@
       "connections": [
         {
           "to": "hallway",
-          "via": "light-wood door with black glass top",
-          "source": "photos confirm a matching door; which of the two is UNCONFIRMED"
+          "via": "light-wood door with black glass top (south door on x=9.5 wall)",
+          "confirmed": true
         }
       ],
       "doors": [],
@@ -262,7 +262,7 @@
         "Which of the two light-wood doors is the Main Bathroom?",
         "Depth + ceiling height? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "Sketch: 2 m wide \u2014 user-confirmed room dimension, not window size. Depth unknown. ESTIMATED (user-confirmed, not measured) \u2014 tape check pending."
+      "dimensionNotes": "Sketch: 2 m wide \u2014 user-confirmed room dimension, not window size. Depth 2.5 m is a blockout estimate. ESTIMATED, not measured."
     },
     {
       "id": "shower-room",
@@ -284,8 +284,8 @@
       "connections": [
         {
           "to": "hallway",
-          "via": "light-wood door with black glass top",
-          "source": "photos confirm a matching door; which of the two is UNCONFIRMED"
+          "via": "light-wood door with black glass top (north door on x=9.5 wall)",
+          "confirmed": true
         }
       ],
       "doors": [],
@@ -297,7 +297,7 @@
         "Which of the two light-wood doors is the Shower Room?",
         "Glass partition / tray / wet-room floor? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "No dimension drawn in sketch. ESTIMATED only for blockout \u2014 tape check needed."
+      "dimensionNotes": "Sketch: 2 m wide (user-confirmed room dimension, not window size). Depth 1.5 m is a blockout estimate. ESTIMATED, not measured."
     },
     {
       "id": "hallway",
@@ -389,7 +389,7 @@
     "windowWidth": 1.4,
     "windowHeight": 1.4,
     "windowSill": 0.9,
-    "notes": "All dimensions are user-confirmed ESTIMATES from the hand-drawn sketch (not measured). Living Room and Bedroom 1 width corrected to 4 m on 2026-12-22. The wall between the Living Room and the Hallway is OBLIQUE (diagonal from (8,0) to (6,4)) with the arched opening in it \u2014 per the sketch. Kitchen depth (2.5 m), toilet depth (1.5 m) and shower depth (2.5 m) are blockout-only estimates \u2014 the sketch gives one side only.",
+    "notes": "All dimensions are user-confirmed ESTIMATES from the hand-drawn sketch (not measured). Living Room and Bedroom 1 width corrected to 4 m on 2026-12-22. The wall between the Living Room and the Hallway is OBLIQUE (diagonal from (8,0) to (6,4)) with the arched opening in it \u2014 per the sketch. Kitchen depth (2.5 m), toilet depth (1.5 m) and shower depth (2.5 m) are blockout-only estimates \u2014 the sketch gives one side only. v3 (2026-12-22): shower/bathroom swapped per the new hand-drawn plan \u2014 Shower is NORTH (z 0-1.5), Bathroom BELOW it (z 1.5-4). All other topology (oblique wall, doors, windows) already matched the new plan.",
     "rooms": [
       {
         "id": "living-room",
@@ -455,16 +455,16 @@
       {
         "id": "bathroom",
         "x0": 9.5,
-        "z0": 0,
+        "z0": 1.5,
         "x1": 11.5,
-        "z1": 1.5
+        "z1": 4
       },
       {
         "id": "shower-room",
         "x0": 9.5,
-        "z0": 1.5,
+        "z0": 0,
         "x1": 11.5,
-        "z1": 4
+        "z1": 1.5
       },
       {
         "id": "bedroom-02",
@@ -577,7 +577,7 @@
           {
             "at": 0.75,
             "type": "door",
-            "id": "bathroom",
+            "id": "shower-room",
             "leaf": "wood"
           }
         ]
@@ -591,7 +591,7 @@
           {
             "at": 2.75,
             "type": "door",
-            "id": "shower-room",
+            "id": "bathroom",
             "leaf": "wood"
           }
         ]
