@@ -17,7 +17,7 @@
     "floorPlan": "references/floor-plan/FLOORPLAN-20261222-01.jpg",
     "walkthroughVideo": "references/videos/VID-20261222-ENT-LIV-01.mp4",
     "entranceCaptureZone": {
-      "note": "CONFIRMED by Batch 1 photos: black/dark-brown entrance door with brown brick-tile cladding on the jamb; cream/off-white walls; beige marble-effect large-format tile floor (same as hallway/living room); exposed white pipes high on walls; recessed ceiling spotlights; black fabric 6-tier shoe rack + laundry basket; framed black/white Arabic calligraphy art on pillar; two identical light-wood/white-frame doors with black top glass panel (toilet + shower \u2014 which is which: UNCONFIRMED); one grey door (room unknown); one open doorway into a pink-walled room with bed + office chair (bedroom 1 or 2: UNCONFIRMED); arched opening (no door leaf) into the Living Room.",
+      "note": "CONFIRMED by Batch 1 photos + user 2026-12-22: black/dark-brown entrance door with brown brick-tile cladding on the jamb; cream/off-white walls; beige marble-effect large-format tile floor (same as hallway/living room); exposed white pipes high on walls; recessed ceiling spotlights; black fabric 6-tier shoe rack + laundry basket; framed black/white Arabic calligraphy art on pillar; two identical light-wood/white-frame doors with black top glass panel (toilet + shower \u2014 which is which: UNCONFIRMED); grey door = BEDROOM 2 (user-confirmed); open doorway = BEDROOM 1, pink room (user-confirmed); arched opening (no door leaf) into the Living Room.",
       "photos": [
         "references/entrance/ENT-20261222-DOOR-01.jpg",
         "references/entrance/ENT-20261222-ARCH-01.jpg",
@@ -50,7 +50,9 @@
       }
     },
     "notes": "Every null below means UNKNOWN \u2014 not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan.",
-    "floorPlanStatus": "hand-drawn sketch, transcribed in docs/FLOOR_PLAN_TRANSCRIPTION.md \u2014 all numbers UNVERIFIED"
+    "floorPlanStatus": "transcription v2 \u2014 connections confirmed by user 2026-12-22 (Bedroom 1 = pink room/open door, grey door = Bedroom 2, sketch numbers = room width/length). Kitchen door still unknown. Dimensions tape-check pending.",
+    "peopleAsObjects": true,
+    "peopleNote": "User decision 2026-12-22: people appearing in reference photos are represented as static objects (scene dressing, same positions/poses as photos) \u2014 not playable characters, no animation."
   },
   "rooms": [
     {
@@ -58,7 +60,7 @@
       "name": "Living Room",
       "dimensions": {
         "length": 8.0,
-        "width": null
+        "width": 3.0
       },
       "ceilingHeight": null,
       "floor": {
@@ -116,18 +118,87 @@
         "references/living-room/LIV-20261222-WALL-01.jpg"
       ],
       "openQuestions": [
-        "Is the sketch \"3 m\" the room width or the window width? Measure length x width + ceiling height (confirm 8 m).",
-        "Living Room window: width x height + sill height?",
-        "Which opening leads to Bedroom 1? No door into a bedroom was visible in the Living Room.",
-        "People/clutter in photos: model rooms empty by default \u2014 confirm OK."
+        "Tape check: confirm 8 m x 3 m + ceiling height.",
+        "Living Room window: width x height + sill height?"
       ],
-      "dimensionNotes": "Sketch: 8 m long side; \"3 m\" marked on window wall \u2014 AMBIGUOUS (room width or window width?). All UNVERIFIED."
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length, not window sizes. Tape check pending."
     },
     {
       "id": "bedroom-01",
       "name": "Bedroom 1",
       "dimensions": {
         "length": 6.0,
+        "width": 3.0
+      },
+      "ceilingHeight": null,
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
+      "skirtingHeight": null,
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "open doorway (no door leaf seen / door already open in photos)",
+          "confirmed": true
+        }
+      ],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Tape check: confirm 6 m x 3 m + ceiling height.",
+        "Window size + sill height?",
+        "Photos + furniture details needed (Batch 2)."
+      ],
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. Pink room. Tape check pending."
+    },
+    {
+      "id": "bedroom-02",
+      "name": "Bedroom 2",
+      "dimensions": {
+        "length": 2.5,
+        "width": 2.0
+      },
+      "ceilingHeight": null,
+      "floor": {
+        "material": null,
+        "colour": null
+      },
+      "walls": {
+        "colour": null,
+        "finish": null
+      },
+      "skirtingHeight": null,
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "grey door",
+          "confirmed": true
+        }
+      ],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "lighting": [],
+      "photos": [],
+      "openQuestions": [
+        "Tape check: confirm 2.5 m x 2 m + ceiling height.",
+        "Photos + furniture details needed (Batch 3)."
+      ],
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. Tape check pending."
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "dimensions": {
+        "length": null,
         "width": null
       },
       "ceilingHeight": null,
@@ -147,80 +218,11 @@
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "DOOR LOCATION UNKNOWN: not marked clearly in sketch; no door seen from Living Room. Which opening leads here?",
-        "Photos + measurements still needed."
+        "DOOR LOCATION UNKNOWN: sketch shows a hallway door, but none was visible in Batch 1. Is it from Bedroom 2, or at a hallway end not yet photographed?",
+        "Other side dimension? Tape check needed.",
+        "Photos needed (Batch 4)."
       ],
-      "dimensionNotes": "Sketch: 6 m on window wall, \"3 m\" on side wall \u2014 both UNVERIFIED, axes to confirm."
-    },
-    {
-      "id": "bedroom-02",
-      "name": "Bedroom 2",
-      "dimensions": {
-        "length": null,
-        "width": null
-      },
-      "ceilingHeight": null,
-      "floor": {
-        "material": null,
-        "colour": null
-      },
-      "walls": {
-        "colour": null,
-        "finish": null
-      },
-      "skirtingHeight": null,
-      "connections": [
-        {
-          "to": "hallway",
-          "via": "door",
-          "source": "sketch only \u2014 UNVERIFIED"
-        }
-      ],
-      "doors": [],
-      "windows": [],
-      "furniture": [],
-      "lighting": [],
-      "photos": [],
-      "openQuestions": [
-        "Confirm: is the pink-walled room (bed + office chair, seen in Batch 1) Bedroom 2?",
-        "Photos + measurements still needed."
-      ],
-      "dimensionNotes": "Sketch: 2.5 m window, \"2 m\" side wall \u2014 both UNVERIFIED."
-    },
-    {
-      "id": "kitchen",
-      "name": "Kitchen",
-      "dimensions": {
-        "length": null,
-        "width": null
-      },
-      "ceilingHeight": null,
-      "floor": {
-        "material": null,
-        "colour": null
-      },
-      "walls": {
-        "colour": null,
-        "finish": null
-      },
-      "skirtingHeight": null,
-      "connections": [
-        {
-          "to": "hallway",
-          "via": "door",
-          "source": "sketch only \u2014 UNVERIFIED"
-        }
-      ],
-      "doors": [],
-      "windows": [],
-      "furniture": [],
-      "lighting": [],
-      "photos": [],
-      "openQuestions": [
-        "Confirm: is the grey door in the hallway the Kitchen?",
-        "Photos + measurements still needed."
-      ],
-      "dimensionNotes": "Sketch: 3 m window wall \u2014 UNVERIFIED."
+      "dimensionNotes": "Sketch: 3 m (one side only) \u2014 user-confirmed room dimension, not window size. Other side unknown. Tape check pending."
     },
     {
       "id": "bathroom",
@@ -253,9 +255,9 @@
       "photos": [],
       "openQuestions": [
         "Which of the two light-wood doors is the Main Bathroom?",
-        "Photos + measurements still needed."
+        "Depth + ceiling height? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "Sketch: 2 m wide \u2014 UNVERIFIED."
+      "dimensionNotes": "Sketch: 2 m wide \u2014 user-confirmed room dimension, not window size. Depth unknown. Tape check pending."
     },
     {
       "id": "shower-room",
@@ -288,9 +290,9 @@
       "photos": [],
       "openQuestions": [
         "Which of the two light-wood doors is the Shower Room?",
-        "Glass partition / tray / wet-room floor? Photos needed."
+        "Glass partition / tray / wet-room floor? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "No dimension drawn in sketch."
+      "dimensionNotes": "No dimension drawn in sketch. Tape check needed."
     },
     {
       "id": "hallway",
@@ -321,6 +323,16 @@
           "confirmed": true
         },
         {
+          "to": "bedroom-01",
+          "via": "open doorway (pink room)",
+          "confirmed": true
+        },
+        {
+          "to": "bedroom-02",
+          "via": "grey door",
+          "confirmed": true
+        },
+        {
           "to": "bathroom",
           "via": "light-wood door with black glass top",
           "confirmed": true
@@ -331,17 +343,7 @@
           "confirmed": true
         },
         {
-          "to": "bedroom-02",
-          "via": "door (grey door or open doorway \u2014 UNCONFIRMED which)",
-          "confirmed": false
-        },
-        {
           "to": "kitchen",
-          "via": "door (grey door or open doorway \u2014 UNCONFIRMED which)",
-          "confirmed": false
-        },
-        {
-          "to": "bedroom-01",
           "via": "UNKNOWN",
           "confirmed": false
         }
@@ -361,8 +363,7 @@
       ],
       "openQuestions": [
         "Hallway length x width + ceiling height?",
-        "Which door leads to Bedroom 1?",
-        "Which opening is Bedroom 2 vs Kitchen?"
+        "Where is the Kitchen door?"
       ]
     }
   ]

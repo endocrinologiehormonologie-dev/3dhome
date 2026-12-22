@@ -1,66 +1,78 @@
-# Floor Plan Transcription — Batch 1 (for your approval)
+# Floor Plan Transcription — Batch 1 (v2, user-confirmed)
 
 **Source:** `references/floor-plan/FLOORPLAN-20261222-01.jpg`
-(hand-drawn sketch, photographed 2026-12-22)
-**Status:** ⚠️ **UNVERIFIED — hand-drawn, not measured.** Every number below is
-transcribed exactly as drawn and flagged `UNVERIFIED`. Phase 2 will not use a
-dimension until you confirm or measure it.
+**Confirmed by user 2026-12-22:** (1) Bedroom 1 = pink room, open door next to the
+Living Room; grey door next to it = Bedroom 2. (2) All numbers in the sketch are
+room **width/length**, not window sizes. (3) People in photos appear as static
+objects (scene dressing), not playable characters.
+
+## The layout in plain English
+
+The apartment is arranged around a **hallway**. You come in through the **black
+entrance door** into the hallway. From the hallway:
+
+- **Arched opening (no door leaf)** → the **Living Room** — a long, narrow room
+  (8 m × 3 m) with one window on the far end wall.
+- **Open doorway** → **Bedroom 1** (the pink room, 6 m × 3 m) — its door is
+  already open in your photos.
+- **Grey door** (right next to Bedroom 1's doorway) → **Bedroom 2** (2.5 m × 2 m).
+- **Two light-wood doors** with black glass tops → **Main Bathroom** (2 m wide)
+  and **Shower Room** — which door is which is still to confirm.
+- **Kitchen** (3 m on one side) — ⚠️ its door was not visible in Batch 1
+  (see open questions below).
+
+The Living Room sits above Bedroom 1 in the sketch, and the Kitchen sits below
+the hallway next to Bedroom 2 — so the apartment is essentially two rows of
+rooms along a central corridor.
 
 ## Schematic (as drawn — NOT to scale)
 
 ```
-        window (3 m marked)
-          │
-   ┌──────┴─────────────────────────┐
-   │                                │  ┌─────────────┐
-   │          LIVING ROOM           ├───┤   HALLWAY  │  entrance "Door" (top)
-   │           8 m long             │   │             ├─ toilet (2 m wide)
-   │                                │   │             │  ("toillte")
-   ├────────────────────────────────┤   │             ├─ douche (shower)
-   │       BEDROOM 1                │   │             │
-   │       6 m window wall          │   │  Door       │  "Door" (vertical)
-   └────────────────────────────────┘   ├──────┐      │
-                                        │Bedrm2│      │
-                                        │2.5 m │      │
-                                        └──────┘      │
-                                        ┌─────────────┘
-                                        │   KITCHEN   │
-                                        │  3 m window │
-                                        └─────────────┘
+   ┌───────────────────────────────┐
+   │        LIVING ROOM           │
+   │          8 m × 3 m           │
+   │          1 window            │
+   └──────────────┬────────────────┘
+   ┌──────────────┴───────┐   ┌─────────────┐
+   │     BEDROOM 1        │   │  HALLWAY    │ ← entrance (black door)
+   │      6 m × 3 m      │   │             ├─ Toilet (2 m wide)
+   │     (pink room)      │   │             ├─ Shower room
+   │      open door       │   │             ├─ Bedroom 2 (grey door)
+   └──────────────────────┘   │             │   2.5 m × 2 m
+                              │             │
+                              └─────┬───────┘
+                                    │
+                              ┌─────┴─────┐
+                              │  KITCHEN  │
+                              │  3 m (1   │
+                              │  side)    │
+                              │ door: ??? │
+                              └───────────┘
 ```
 
 ## Transcription, room by room
 
-| Room | Sketch data (all UNVERIFIED) | Cross-check vs Batch 1 photos |
-|---|---|---|
-| **Living Room** | 8 m (top edge); "3 m" marked on window wall | ✅ Long narrow room confirmed. One window on the short end wall + wall AC beside it; arched opening (no door leaf) to hallway. ⚠️ **"3 m" is ambiguous — room width or window width?** |
-| **Bedroom 1** | 6 m (window wall); "3 m" on side wall | ❌ No photos yet. ⚠️ **Door location unclear in the sketch and no door into Bedroom 1 was visible in the Living Room photos.** |
-| **Bedroom 2** | 2.5 m window; "2 m" side wall | ❌ No photos yet. A pink-walled room with bed + office chair was seen through a hallway doorway — possibly Bedroom 2, unconfirmed. |
-| **Kitchen** | 3 m window wall | ❌ No photos yet. Possibly the grey door seen in the hallway, unconfirmed. |
-| **Main Bathroom ("toillte")** | 2 m wide | ❌ No interior photos yet. One of the two identical light-wood doors with a black glass top, seen in the hallway. |
-| **Shower Room ("Douche")** | No dimension drawn | ❌ No interior photos yet. The other light-wood door. Which is which: unconfirmed. |
-| **Hallway** | No dimensions drawn | ✅ Hallway confirmed: beige marble-effect tiles, cream walls, recessed spotlights, exposed pipes high on the walls. Doors/openings seen: entrance (black door, brown-brick cladding), arched opening to Living Room, grey door, open doorway to pink room, two wood/glass doors. |
+| Room | Dimensions (sketch — user-confirmed meaning, tape check pending) | Door / connection | Cross-check vs Batch 1 photos |
+|---|---|---|---|
+| **Living Room** | **8 m × 3 m** | Arched opening (no door) → hallway | ✅ Long narrow room; one window + AC on far end wall |
+| **Bedroom 1** | **6 m × 3 m** | Open doorway from hallway (pink room) | ✅ Seen through the doorway: pink walls, bed, office chair |
+| **Bedroom 2** | **2.5 m × 2 m** | Grey door from hallway | ✅ Grey door seen in hallway photos |
+| **Kitchen** | **3 m** (one side; other side unknown) | ⚠️ **Door location unknown** | ❌ Not visible in Batch 1 photos |
+| **Main Bathroom ("toillte")** | **2 m wide** (depth unknown) | Light-wood door from hallway | ✅ One of the two identical wood doors |
+| **Shower Room ("Douche")** | No dimension drawn | Light-wood door from hallway | ✅ The other identical wood door |
+| **Hallway** | Unknown (not drawn) | Entrance + 5 openings (above) | ✅ Beige marble tiles, cream walls, shoe rack |
 
-## What is confirmed by photos vs. what still needs you
+## Still open (only these remain)
 
-**Confirmed (photos):** entrance door; hallway exists and connects to Living Room
-via an arch; two identical wood/glass doors; one grey door; one open doorway into a
-pink bedroom; Living Room has exactly one window (with AC + curtain) and no
-ordinary door to a bedroom.
+1. **Where is the Kitchen's door?** The sketch draws a door on the kitchen's
+   hallway-side wall, but no kitchen door appeared in the Batch 1 photos. Is it
+   **from Bedroom 2**, or at a hallway end I haven't seen yet? (Batch 2/3 photos
+   will likely reveal it — or just tell me.)
+2. **Tape check:** are the sketch sizes measured or estimated? (Living Room
+   8 × 3, Bedroom 1 6 × 3, Bedroom 2 2.5 × 2, Toilet 2 m, Kitchen 3 m.) Please
+   measure when convenient — ceiling heights too.
+3. **Which wood door is the toilet and which is the shower?** Batch 5 photos
+   will confirm this too.
 
-**Needs your confirmation / a tape measure (please reply with these):**
-
-1. **Which opening leads to Bedroom 1?** Grey door, pink room, through Bedroom 2,
-   or somewhere I haven't seen?
-2. **Is the grey door the Kitchen or Bedroom 2?** And is the pink room Bedroom 1
-   or Bedroom 2?
-3. **Living Room width** — is the sketch's "3 m" the room's width or the window's
-   width? Measure length × width + ceiling height (the sketch's 8 m too).
-4. **Window + door sizes** (Living Room window: width × height + sill height;
-   entrance door and hallway doors: width × height).
-5. **Are the sketch numbers measured or estimated?** (8 m / 6 m / 2.5 m / 3 m / 2 m / 2 m)
-6. **Which wood door is the toilet and which is the shower?** (Batch 5 photos will
-   confirm this too.)
-
-Until these are answered, `data/apartment-layout.json` keeps the unverified
-values flagged and all other dimensions `null`.
+Everything else in Batch 1 is now confirmed and recorded in
+`data/apartment-layout.json` and `docs/05_REFERENCE_CATALOG.md`.

@@ -10,9 +10,9 @@ yet surveyed — do not model it.**
 |---|---|---|---|---|---|
 | Entrance | ✅ Received (9 photos) | Sketch only | ✅ Received | 6 open Qs | ✅ Batch 1 logged |
 | Living Room | ✅ Received (9 photos + panorama + video) | Sketch only | ✅ Received | 4 open Qs | ✅ Batch 1 logged |
-| Bedroom 1 | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 2 |
-| Bedroom 2 | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 3 |
-| Kitchen | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 4 |
+| Bedroom 1 | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 2 (door confirmed) |
+| Bedroom 2 | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 3 (door confirmed) |
+| Kitchen | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 4 (door location ?) |
 | Main Bathroom | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
 | Shower Room | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
 | Hallway | ✅ Received (6 shots) | Not yet | ✅ Received | 3 open Qs | ✅ Batch 1 logged |
@@ -41,18 +41,20 @@ yet surveyed — do not model it.**
 - **Materials / colours:** Cream walls, beige marble-effect tiles, brown brick
   cladding, black door.
 - **Photos received:** 9 (2026-12-22) + panorama + video. See `references/entrance/`.
+**People:** user decision 2026-12-22 — people in photos appear as static
+objects (scene dressing) in the 3D scene, not playable characters.
+
 - **Open questions:** Entrance door width × height / swing? Which door is the
-  toilet vs. the shower? Which openings are Bedroom 1 / Bedroom 2 / Kitchen?
-  Hallway length × width?
+  toilet vs. the shower? Where is the Kitchen's door? Hallway length × width?
 
 ## Living Room
 
 - **Location / connections:** ✅ Confirmed: long room, connects to the hallway
   only via an **arched opening (no door leaf)** — leopard-print fabric is
   currently draped over it. No ordinary door to a bedroom was visible.
-- **Dimensions:** Length 8 m **from sketch — UNVERIFIED**. Width unknown: the
-  sketch's "3 m" on the window wall is ambiguous (room width or window width?).
-  Ceiling height unknown.
+**Dimensions:** 8 m × 3 m from sketch — user-confirmed 2026-12-22 that the
+numbers are room width/length (not window sizes). Tape check + ceiling height
+still pending.
 - **Architecture:** Cream/off-white walls; white ceiling with recessed spotlights
   and a tray/drop-ceiling detail along one side; beige marble-effect large-format
   tile floor; **one window** on the short (window) end wall — beige/aluminium
@@ -66,52 +68,57 @@ yet surveyed — do not model it.**
 - **Materials / colours:** Cream walls, beige marble-effect tiles, light wood
   coffee table, dark wood desk.
 - **Photos received:** 9 (2026-12-22) + panorama + video. See `references/living-room/`.
-- **Open questions:** Is "3 m" the room width or the window width? Measure
-  length × width + ceiling height (confirm 8 m). Window width × height + sill
-  height? Which opening leads to Bedroom 1?
+**Open questions:** Tape check: confirm 8 m × 3 m + ceiling height. Window
+  width × height + sill height?
 
 ## Bedroom 1
 
-- **Location / connections:** ⚠️ **Door location unknown** — not marked clearly
-  in the sketch, and no door into a bedroom was visible in the Living Room.
-  A pink-walled room with a bed + office chair was seen through a hallway
-  doorway — possibly Bedroom 1, unconfirmed.
-- **Dimensions:** Sketch only (UNVERIFIED): 6 m on window wall, "3 m" on side wall.
+**Location / connections:** ✅ Confirmed by user: **Bedroom 1 = the pink room**,
+next to the Living Room, entered through the open doorway in the hallway
+photos (door already open).
+- **Dimensions:** 6 m × 3 m from sketch (user-confirmed: room width/length).
+  Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture:** Unknown. (Bed, mattress, pillows, blankets, wardrobe, bedside tables, lighting.)
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-- **Open questions:** Which opening leads here (grey door / pink room / through
-  Bedroom 2)? Window count/orientation? Photos + measurements needed (Batch 2).
+**Open questions:** Tape check: confirm 6 m × 3 m + ceiling height. Window
+  size + sill height? Photos + furniture details needed (Batch 2).
 
 ## Bedroom 2
 
-- **Location / connections:** Sketch: door from hallway (UNVERIFIED). Possibly
-  the grey door or the pink room doorway — unconfirmed.
-- **Dimensions:** Sketch only (UNVERIFIED): 2.5 m window, "2 m" side wall.
+**Location / connections:** ✅ Confirmed by user: **Bedroom 2 = the grey door**
+in the hallway, next to Bedroom 1's doorway.
+- **Dimensions:** 2.5 m × 2 m from sketch (user-confirmed: room width/length).
+  Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture:** Unknown.
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-- **Open questions:** Confirm pink room / grey door? Photos + measurements needed (Batch 3).
+**Open questions:** Tape check: confirm 2.5 m × 2 m + ceiling height. Photos +
+  furniture details needed (Batch 3).
 
 ## Kitchen
 
-- **Location / connections:** Sketch: door from hallway (UNVERIFIED). Possibly
-  the grey door — unconfirmed.
-- **Dimensions:** Sketch only (UNVERIFIED): 3 m window wall.
+**Location / connections:** ⚠️ **Door location unknown.** The sketch draws a
+door on the kitchen's hallway-side wall, but no kitchen door was visible in
+Batch 1 photos. Possibly from Bedroom 2, or at a hallway end not yet
+photographed.
+- **Dimensions:** 3 m on one side (sketch; user-confirmed room dimension).
+  Other side unknown. Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture / appliances:** Unknown. (Cabinets, countertop, sink, fridge, stove, tiles.)
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-- **Open questions:** Is the grey door the Kitchen? Window over sink? Gas or
+**Open questions:** Where is the Kitchen's door? Window over sink? Gas or
   electric hob? Photos + measurements needed (Batch 4).
 
 ## Main Bathroom
 
 - **Location / connections:** ✅ Hallway, via one of the two identical light-wood
   doors with a black glass top — which one is unconfirmed.
-- **Dimensions:** Sketch only (UNVERIFIED): 2 m wide.
+**Dimensions:** 2 m wide (sketch; user-confirmed room dimension). Depth
+  unknown. Tape check pending.
 - **Architecture:** Unknown.
 - **Fixtures:** Unknown. (Toilet, washbasin, mirror, tiles, lighting.)
 - **Materials / colours:** Unknown.
@@ -132,14 +139,14 @@ yet surveyed — do not model it.**
 
 ## Hallway (Connecting)
 
-- **Location / connections:** ✅ Confirmed by Batch 1 photos: entrance (black
-  door) → hallway → arched opening to Living Room; grey door; open doorway to
-  pink room; two wood/glass doors (toilet + shower).
+**Location / connections:** ✅ Confirmed: entrance (black door) → hallway →
+  arched opening to Living Room; open doorway → Bedroom 1 (pink room); grey
+  door → Bedroom 2; two wood/glass doors → toilet + shower.
 - **Dimensions:** Unknown (not drawn in sketch, not yet measured).
 - **Architecture:** Cream/off-white walls, white ceiling with recessed
   spotlights, exposed white pipes high on walls, beige marble-effect tile floor.
 - **Furniture / lighting:** Black fabric 6-tier shoe rack + laundry basket,
   framed calligraphy art, stool with luggage; recessed ceiling spotlights.
 - **Photos received:** 6 hallway/entrance shots (2026-12-22).
-- **Open questions:** Length × width + ceiling height? Which doors lead to
-  Bedroom 1 / Bedroom 2 / Kitchen?
+**Open questions:** Length × width + ceiling height? Where is the Kitchen's
+  door?
