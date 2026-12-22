@@ -80,6 +80,20 @@ controller.onModeChange = (m) => { modeLabel.textContent = m === 'walk' ? 'Walk 
 document.addEventListener('pointerlockchange', () => {
   clickOverlay.style.display = document.pointerLockElement === renderer.domElement ? 'none' : 'flex';
 });
+document.addEventListener('pointerlockerror', () => {
+  clickOverlay.textContent = 'Mouse lock blocked here — press and drag to look around instead';
+});
+// The overlay covers the canvas, so it must request pointer lock itself.
+clickOverlay.addEventListener('click', () => renderer.domElement.requestPointerLock());
+// Fallback: drag-to-look when pointer lock is unavailable (e.g. sandboxed previews).
+let dragging = false;
+renderer.domElement.addEventListener('mousedown', () => { dragging = true; });
+addEventListener('mouseup', () => { dragging = false; });
+addEventListener('mousemove', (e) => {
+  if (!dragging || document.pointerLockElement === renderer.domElement) return;
+  controller.yaw -= e.movementX * 0.0022;
+  controller.pitch = Math.max(-1.45, Math.min(1.45, controller.pitch - e.movementY * 0.0022));
+});
 
 const QUALITY = {
   low: { pr: 1, shadows: false },
