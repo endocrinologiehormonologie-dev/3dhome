@@ -50,7 +50,7 @@
       }
     },
     "notes": "Every null below means UNKNOWN \u2014 not zero, not a default. Values are filled only from photographs, measurements, and the approved floor plan.",
-    "floorPlanStatus": "transcription v2 \u2014 connections confirmed by user 2026-12-22 (Bedroom 1 = pink room/open door, grey door = Bedroom 2, sketch numbers = room width/length). Kitchen door still unknown. Dimensions tape-check pending.",
+    "floorPlanStatus": "transcription v2 \u2014 all connections confirmed by user 2026-12-22 (Kitchen: open doorway, no door, next to Shower Room). Dimensions are ESTIMATES from sketch, not measured \u2014 tape check pending.",
     "peopleAsObjects": true,
     "peopleNote": "User decision 2026-12-22: people appearing in reference photos are represented as static objects (scene dressing, same positions/poses as photos) \u2014 not playable characters, no animation."
   },
@@ -121,7 +121,7 @@
         "Tape check: confirm 8 m x 3 m + ceiling height.",
         "Living Room window: width x height + sill height?"
       ],
-      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length, not window sizes. Tape check pending."
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length, not window sizes. ESTIMATED (user-confirmed, not measured) \u2014 tape check pending."
     },
     {
       "id": "bedroom-01",
@@ -157,7 +157,7 @@
         "Window size + sill height?",
         "Photos + furniture details needed (Batch 2)."
       ],
-      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. Pink room. Tape check pending."
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. Pink room. ESTIMATED (user-confirmed, not measured) \u2014 tape check pending."
     },
     {
       "id": "bedroom-02",
@@ -192,7 +192,7 @@
         "Tape check: confirm 2.5 m x 2 m + ceiling height.",
         "Photos + furniture details needed (Batch 3)."
       ],
-      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. Tape check pending."
+      "dimensionNotes": "User-confirmed 2026-12-22: sketch numbers are room width/length. ESTIMATED (user-confirmed, not measured) \u2014 tape check pending."
     },
     {
       "id": "kitchen",
@@ -211,18 +211,23 @@
         "finish": null
       },
       "skirtingHeight": null,
-      "connections": [],
+      "connections": [
+        {
+          "to": "hallway",
+          "via": "open doorway \u2014 NO door leaf, next to Shower Room",
+          "confirmed": true
+        }
+      ],
       "doors": [],
       "windows": [],
       "furniture": [],
       "lighting": [],
       "photos": [],
       "openQuestions": [
-        "DOOR LOCATION UNKNOWN: sketch shows a hallway door, but none was visible in Batch 1. Is it from Bedroom 2, or at a hallway end not yet photographed?",
         "Other side dimension? Tape check needed.",
         "Photos needed (Batch 4)."
       ],
-      "dimensionNotes": "Sketch: 3 m (one side only) \u2014 user-confirmed room dimension, not window size. Other side unknown. Tape check pending."
+      "dimensionNotes": "Sketch: 3 m (one side only) \u2014 ESTIMATED, not measured. Other side unknown."
     },
     {
       "id": "bathroom",
@@ -257,7 +262,7 @@
         "Which of the two light-wood doors is the Main Bathroom?",
         "Depth + ceiling height? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "Sketch: 2 m wide \u2014 user-confirmed room dimension, not window size. Depth unknown. Tape check pending."
+      "dimensionNotes": "Sketch: 2 m wide \u2014 user-confirmed room dimension, not window size. Depth unknown. ESTIMATED (user-confirmed, not measured) \u2014 tape check pending."
     },
     {
       "id": "shower-room",
@@ -292,7 +297,7 @@
         "Which of the two light-wood doors is the Shower Room?",
         "Glass partition / tray / wet-room floor? Photos needed (Batch 5)."
       ],
-      "dimensionNotes": "No dimension drawn in sketch. Tape check needed."
+      "dimensionNotes": "No dimension drawn in sketch. ESTIMATED only for blockout \u2014 tape check needed."
     },
     {
       "id": "hallway",
@@ -344,8 +349,8 @@
         },
         {
           "to": "kitchen",
-          "via": "UNKNOWN",
-          "confirmed": false
+          "via": "open doorway (no door leaf), next to Shower Room",
+          "confirmed": true
         }
       ],
       "doors": [],
@@ -366,5 +371,282 @@
         "Where is the Kitchen door?"
       ]
     }
-  ]
+  ],
+  "blockout": {
+    "status": "phase-2-proposal-ESTIMATED-dimensions-awaiting-approval",
+    "coordinateSystem": {
+      "origin": "NW corner of Living Room",
+      "x": "east (metres)",
+      "z": "south (metres)",
+      "y": "up (metres)"
+    },
+    "ceilingHeight": 2.7,
+    "wallThickness": 0.15,
+    "doorWidth": 0.9,
+    "doorHeight": 2.1,
+    "archWidth": 1.1,
+    "archHeight": 2.2,
+    "windowWidth": 1.4,
+    "windowHeight": 1.4,
+    "windowSill": 0.9,
+    "notes": "All dimensions are user-confirmed ESTIMATES from the hand-drawn sketch (not measured). Ceiling height, wall thickness, door/window sizes are typical defaults, also unmeasured. Kitchen depth (2.5 m) and toilet/shower depths (1.5 m) are blockout-only estimates \u2014 the sketch gives one side only. Area north of the hallway between the Living Room and the toilet/shower (x 8-9.5, z 0-3) is left as exterior void \u2014 confirm what is there (core/shaft?).",
+    "rooms": [
+      {
+        "id": "living-room",
+        "x0": 0,
+        "z0": 0,
+        "x1": 8,
+        "z1": 3
+      },
+      {
+        "id": "bedroom-01",
+        "x0": 0,
+        "z0": 3,
+        "x1": 6,
+        "z1": 6
+      },
+      {
+        "id": "hallway",
+        "x0": 6,
+        "z0": 3,
+        "x1": 11.5,
+        "z1": 6
+      },
+      {
+        "id": "bathroom",
+        "x0": 9.5,
+        "z0": 0,
+        "x1": 11.5,
+        "z1": 1.5
+      },
+      {
+        "id": "shower-room",
+        "x0": 9.5,
+        "z0": 1.5,
+        "x1": 11.5,
+        "z1": 3
+      },
+      {
+        "id": "bedroom-02",
+        "x0": 6,
+        "z0": 6,
+        "x1": 8.5,
+        "z1": 8
+      },
+      {
+        "id": "kitchen",
+        "x0": 8.5,
+        "z0": 6,
+        "x1": 11.5,
+        "z1": 8.5
+      }
+    ],
+    "walls": [
+      {
+        "axis": "z",
+        "fixed": 0,
+        "from": 0,
+        "to": 8,
+        "openings": []
+      },
+      {
+        "axis": "z",
+        "fixed": 0,
+        "from": 9.5,
+        "to": 11.5,
+        "openings": []
+      },
+      {
+        "axis": "x",
+        "fixed": 0,
+        "from": 0,
+        "to": 6,
+        "openings": [
+          {
+            "at": 1.5,
+            "type": "window"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 6,
+        "from": 0,
+        "to": 6,
+        "openings": [
+          {
+            "at": 3,
+            "type": "window"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 6,
+        "from": 6,
+        "to": 8.5,
+        "openings": [
+          {
+            "at": 7.25,
+            "type": "door",
+            "id": "bedroom-02",
+            "leaf": "grey"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 6,
+        "from": 8.5,
+        "to": 11.5,
+        "openings": [
+          {
+            "at": 10,
+            "type": "arch",
+            "id": "kitchen"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 8,
+        "from": 6,
+        "to": 8.5,
+        "openings": [
+          {
+            "at": 7.25,
+            "type": "window"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 8.5,
+        "from": 8.5,
+        "to": 11.5,
+        "openings": [
+          {
+            "at": 10,
+            "type": "window"
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "fixed": 11.5,
+        "from": 0,
+        "to": 8.5,
+        "openings": []
+      },
+      {
+        "axis": "x",
+        "fixed": 8.5,
+        "from": 6,
+        "to": 8,
+        "openings": []
+      },
+      {
+        "axis": "x",
+        "fixed": 9.5,
+        "from": 0,
+        "to": 1.5,
+        "openings": [
+          {
+            "at": 0.75,
+            "type": "door",
+            "id": "bathroom",
+            "leaf": "wood"
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "fixed": 9.5,
+        "from": 1.5,
+        "to": 3,
+        "openings": [
+          {
+            "at": 2.25,
+            "type": "door",
+            "id": "shower-room",
+            "leaf": "wood"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 1.5,
+        "from": 9.5,
+        "to": 11.5,
+        "openings": []
+      },
+      {
+        "axis": "z",
+        "fixed": 3,
+        "from": 0,
+        "to": 6,
+        "openings": []
+      },
+      {
+        "axis": "z",
+        "fixed": 3,
+        "from": 6,
+        "to": 8,
+        "openings": [
+          {
+            "at": 7,
+            "type": "arch",
+            "id": "living-room"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 3,
+        "from": 8,
+        "to": 9.5,
+        "openings": [
+          {
+            "at": 8.75,
+            "type": "door",
+            "id": "entrance",
+            "leaf": "black"
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "fixed": 3,
+        "from": 9.5,
+        "to": 11.5,
+        "openings": []
+      },
+      {
+        "axis": "x",
+        "fixed": 6,
+        "from": 3,
+        "to": 6,
+        "openings": [
+          {
+            "at": 4.5,
+            "type": "door",
+            "id": "bedroom-01",
+            "leaf": "white"
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "fixed": 8,
+        "from": 0,
+        "to": 3,
+        "openings": []
+      }
+    ],
+    "spawn": {
+      "x": 10.8,
+      "z": 5.2,
+      "yaw": 1.57
+    }
+  }
 }

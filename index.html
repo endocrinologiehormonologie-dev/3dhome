@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>MY REAL HOME — Level 01 · Phase 2 Blockout</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #222; font-family: system-ui, sans-serif; }
+    #app { position: fixed; inset: 0; }
+    canvas { display: block; }
+    .hud { position: fixed; z-index: 10; color: #fff; pointer-events: none; }
+    #topbar {
+      top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 12px;
+      padding: 10px 14px; background: linear-gradient(rgba(0,0,0,.55), transparent);
+      font-size: 13px;
+    }
+    #topbar b { font-size: 15px; letter-spacing: .04em; }
+    .badge { background: #b45309; color: #fff; padding: 3px 8px; border-radius: 4px; font-weight: 700; font-size: 11px; }
+    #roomLabel {
+      top: 56px; left: 50%; transform: translateX(-50%);
+      font-size: 22px; font-weight: 700; text-shadow: 0 2px 10px rgba(0,0,0,.7);
+      opacity: 0; transition: opacity .25s;
+    }
+    #hint {
+      bottom: 12px; left: 50%; transform: translateX(-50%);
+      background: rgba(0,0,0,.55); padding: 8px 14px; border-radius: 8px; font-size: 13px; text-align: center;
+    }
+    #clickToLook {
+      inset: 0; display: flex; align-items: center; justify-content: center;
+      background: rgba(0,0,0,.35); font-size: 20px; font-weight: 600; cursor: pointer;
+      pointer-events: auto; z-index: 20;
+    }
+    #qualityBox { pointer-events: auto; margin-left: auto; font-size: 13px; }
+    select { padding: 4px 6px; border-radius: 4px; }
+    kbd { background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.35); border-radius: 3px; padding: 1px 5px; font-family: inherit; }
+  </style>
+</head>
+<body>
+<div id="app"></div>
+<div id="topbar" class="hud">
+  <b>MY REAL HOME — Level 01</b>
+  <span class="badge">PHASE 2 BLOCKOUT · ESTIMATED DIMENSIONS</span>
+  <span id="modeLabel">Walk Mode</span>
+  <span id="posLabel"></span>
+  <label id="qualityBox">Quality
+    <select id="quality">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high" selected>High</option>
+      <option value="ultra">Ultra</option>
+    </select>
+  </label>
+</div>
+<div id="roomLabel" class="hud"></div>
+<div id="hint" class="hud">
+  <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · Mouse look · <kbd>Shift</kbd> sprint ·
+  <kbd>F</kbd> Walk / Free-Fly · <kbd>Space</kbd> jump (walk) / up (fly) · <kbd>Ctrl</kbd> down (fly) · <kbd>R</kbd> reset
+</div>
+<div id="clickToLook" class="hud">Click to look around</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

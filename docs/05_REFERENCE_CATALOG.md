@@ -12,7 +12,7 @@ yet surveyed — do not model it.**
 | Living Room | ✅ Received (9 photos + panorama + video) | Sketch only | ✅ Received | 4 open Qs | ✅ Batch 1 logged |
 | Bedroom 1 | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 2 (door confirmed) |
 | Bedroom 2 | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 3 (door confirmed) |
-| Kitchen | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 4 (door location ?) |
+| Kitchen | Not received | Sketch only | ✅ Received | 2 open Qs | ⏳ Awaiting Batch 4 (open doorway confirmed) |
 | Main Bathroom | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
 | Shower Room | Not received | Sketch only | ✅ Received | 3 open Qs | ⏳ Awaiting Batch 5 |
 | Hallway | ✅ Received (6 shots) | Not yet | ✅ Received | 3 open Qs | ✅ Batch 1 logged |
@@ -53,8 +53,8 @@ objects (scene dressing) in the 3D scene, not playable characters.
   only via an **arched opening (no door leaf)** — leopard-print fabric is
   currently draped over it. No ordinary door to a bedroom was visible.
 **Dimensions:** 8 m × 3 m from sketch — user-confirmed 2026-12-22 that the
-numbers are room width/length (not window sizes). Tape check + ceiling height
-still pending.
+numbers are room width/length (not window sizes). **ESTIMATED, not measured** —
+tape check + ceiling height still pending.
 - **Architecture:** Cream/off-white walls; white ceiling with recessed spotlights
   and a tray/drop-ceiling detail along one side; beige marble-effect large-format
   tile floor; **one window** on the short (window) end wall — beige/aluminium
@@ -77,7 +77,7 @@ still pending.
 next to the Living Room, entered through the open doorway in the hallway
 photos (door already open).
 - **Dimensions:** 6 m × 3 m from sketch (user-confirmed: room width/length).
-  Tape check pending.
+  **ESTIMATED, not measured.** Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture:** Unknown. (Bed, mattress, pillows, blankets, wardrobe, bedside tables, lighting.)
 - **Materials / colours:** Unknown.
@@ -90,7 +90,7 @@ photos (door already open).
 **Location / connections:** ✅ Confirmed by user: **Bedroom 2 = the grey door**
 in the hallway, next to Bedroom 1's doorway.
 - **Dimensions:** 2.5 m × 2 m from sketch (user-confirmed: room width/length).
-  Tape check pending.
+  **ESTIMATED, not measured.** Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture:** Unknown.
 - **Materials / colours:** Unknown.
@@ -100,18 +100,17 @@ in the hallway, next to Bedroom 1's doorway.
 
 ## Kitchen
 
-**Location / connections:** ⚠️ **Door location unknown.** The sketch draws a
-door on the kitchen's hallway-side wall, but no kitchen door was visible in
-Batch 1 photos. Possibly from Bedroom 2, or at a hallway end not yet
-photographed.
-- **Dimensions:** 3 m on one side (sketch; user-confirmed room dimension).
-  Other side unknown. Tape check pending.
+**Location / connections:** ✅ Confirmed by user: **no door** — the Kitchen
+opens straight into the hallway through an open doorway, next to the Shower
+Room door.
+- **Dimensions:** 3 m on one side (sketch; ESTIMATED, not measured). Other
+  side unknown. Tape check pending.
 - **Architecture:** Unknown.
 - **Furniture / appliances:** Unknown. (Cabinets, countertop, sink, fridge, stove, tiles.)
 - **Materials / colours:** Unknown.
 - **Photos received:** None.
-**Open questions:** Where is the Kitchen's door? Window over sink? Gas or
-  electric hob? Photos + measurements needed (Batch 4).
+**Open questions:** Other side dimension? Window over sink? Gas or electric
+  hob? Photos + measurements needed (Batch 4).
 
 ## Main Bathroom
 

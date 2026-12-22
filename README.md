@@ -70,9 +70,9 @@ Track progress in [`docs/05_REFERENCE_CATALOG.md`](docs/05_REFERENCE_CATALOG.md)
 
 | Phase | Name | Status |
 |---|---|---|
-| 1 | Information collection | **In progress — awaiting first photo batch** |
-| 2 | Architectural blockout | Blocked on Phase 1 |
-| 3 | Environment modeling | Not started |
+| 1 | Information collection | Batch 1 logged + layout confirmed; tape measurements still pending |
+| 2 | Architectural blockout | **Built — awaiting your approval** |
+| 3 | Environment modeling | Blocked on Phase 2 approval |
 | 4 | Materials & lighting | Not started |
 | 5 | Gameplay (Walk / Free-Fly) | Not started |
 | 6 | User interface | Not started |
