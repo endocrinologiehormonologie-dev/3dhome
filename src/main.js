@@ -4,6 +4,8 @@
 import * as THREE from 'three';
 import { buildBlockout } from './blockout.js';
 import { FirstPersonController } from './controller.js';
+import { buildEntrance } from './rooms/entrance.js';
+import { buildLivingRoom } from './rooms/living-room.js';
 
 const NAMES = {
   'living-room': 'Living Room',
@@ -41,6 +43,9 @@ scene.add(sun);
 const data = await fetch('/data/apartment-layout.json').then((r) => r.json());
 const plan = data.blockout;
 const { colliders } = buildBlockout(scene, plan);
+// Phase 3: furnish the two surveyed rooms (other rooms stay empty blockout
+// until their photographs arrive).
+colliders.push(...buildEntrance(scene), ...buildLivingRoom(scene));
 
 function pointInPoly(x, z, poly) {
   let inside = false;

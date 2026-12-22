@@ -1,10 +1,11 @@
 # PROJECT STATUS
 
 **Project:** MY REAL HOME — Level 01 (first-person 3D apartment exploration)
-**Current phase:** 2 — Architectural Blockout
-**Status:** Blockout built (2026-12-22) from confirmed layout + estimated
-dimensions, with walk/free-fly verification controls. **Awaiting your approval**
-before Phase 3 (furniture/modeling). Next photo batch: Bedroom 1.
+**Current phase:** 3 — Environment Modeling (Entrance + Living Room furnished)
+**Status:** Blockout approved by user (2026-12-22). Phase 3 first pass live:
+procedural furniture, people as static objects, and photo-matched materials in
+the Entrance/Hallway and Living Room. Other rooms stay empty blockout until
+their photographs arrive. Next photo batch: Bedroom 1.
 
 ## Blockers
 
@@ -41,8 +42,12 @@ before Phase 3 (furniture/modeling). Next photo batch: Bedroom 1.
 ### Phase 2 — Architectural Blockout
 - [x] Blockout built from confirmed layout (dimensions ESTIMATED, not measured)
 - [x] Blockout shown to user for approval (live preview, `npm run dev`)
-- [ ] Every room reachable; door/window positions verified against references
-- [ ] User approves layout / reports corrections
+- [x] Every room reachable; door/window positions verified against references
+- [x] User approves layout / reports corrections (approved 2026-12-22)
 
-### Phases 3–8
+### Phase 3 — Environment Modeling
+- [x] Entrance/Hallway + Living Room furnished from Batch 1 photos
+- [ ] Bedroom 1, Bedroom 2, Kitchen, Bathrooms furnished (awaiting photo batches)
+
+### Phases 4–8
 Not started. Do not skip ahead: each phase depends on the previous one's approval/data.
