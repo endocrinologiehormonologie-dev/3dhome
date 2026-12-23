@@ -1,58 +1,70 @@
-# Floor Plan Transcription — 3D Reference v6
+# Floor Plan Reference — Unreal restart
 
 **Controlling top view:** `references/floor-plan/APARTMENT-3D-01-TOP.jpg`
-**Angled wall/opening cross-checks:** `references/floor-plan/APARTMENT-3D-02-ANGLE.jpg` through `APARTMENT-3D-05-ANGLE.jpg`
-**Status:** full blockout topology rebuilt from these screenshots; user review pending.
+**Angled cross-checks:** `references/floor-plan/APARTMENT-3D-02-ANGLE.jpg` through `APARTMENT-3D-05-ANGLE.jpg`
+**Status:** reference transcription only. No UE blockout has been built or approved.
 
-## Reference and orientation
+## Source priority and orientation
 
-The user-provided top view and four angled views now control room adjacency and shape. The older hand-drawn plan remains useful for the user-confirmed dimension labels, but the screenshots resolve the spatial arrangement. For the coordinate system in `data/apartment-layout.json`, the image top is north (`z=0`), the image bottom is south (increasing `z`), and east is increasing `x`.
+The five user-provided 3D screenshots control room topology for the fresh Unreal
+blockout. The hand-drawn plans remain useful for the user's dimension labels and
+corrections. The top of the screenshot is north; its bottom is south. The images
+are not a measured survey, so exact lengths and offsets must not be inferred as
+measurements.
 
-The screenshots are visual references, not a measured survey. Known sketch dimensions remain estimates; unmarked lengths, offsets, door/window widths, and wall positions are blockout estimates. Unknown survey dimensions remain `null`.
+`data/apartment-layout.json` retains geometry from the **archived Three.js
+prototype** for history only. It is not an approved UE specification: rebuild the
+room shells/openings in Unreal from the screenshots and get user review before
+detailing.
 
-## Layout read from the top view
+## Room arrangement shown
 
-- **Northwest:** Living Room. It is mostly rectangular; its east wall is straight for most of its run, then turns into a short oblique segment at the southeast corner. The one and only Living Room entrance is in that angled segment, opening to the Hallway.
-- **Southwest:** Bedroom 1 directly below the Living Room. Its doorway is on the east side toward the Hallway.
-- **South-central:** Bedroom 2, east of Bedroom 1 and south of the Hallway; its entry is on the north side.
-- **East / southeast:** Kitchen is east of Bedroom 2, begins directly below the wet rooms, and opens from the Hallway without a door leaf.
-- **Northeast:** Shower is above/north of the Bathroom. Both connect to the Hallway through separate doors.
-- **Center:** Hallway is a stepped connector between the Living Room, bedroom entries, wet-room doors, Kitchen, and Entrance.
-- **Entrance:** The apartment entry is at the north end of the Hallway; the screenshots do not show a separate enclosed foyer.
-- **Windows:** one on the Living Room's west exterior wall and one along the south exterior wall of Bedroom 1, Bedroom 2, and Kitchen, as visible in the top/angled views.
+- **Northwest:** Living Room. Mostly rectangular; the east wall is straight for
+  most of its run and turns into a short oblique segment at the southeast corner.
+  Its only Hallway entrance is in that angled segment.
+- **Southwest:** Bedroom 1, directly below the Living Room; entry from the Hallway
+  on its east side.
+- **South-central:** Bedroom 2, east of Bedroom 1 and below the Hallway; grey-door
+  entry on its north side.
+- **East/southeast:** Kitchen, east of Bedroom 2 and directly below the Shower /
+  Bathroom pair; open Hallway entry with no door leaf.
+- **Northeast:** Shower above/north of Main Bathroom; separate Hallway entries.
+- **Center:** stepped Hallway connecting Entrance, Living Room, Bedroom 1,
+  Bedroom 2, Kitchen, Shower, and Bathroom.
+- **Entrance:** at the north end of the Hallway; images do not show a separate
+  enclosed foyer.
+- **Windows:** Living Room exterior wall and south exterior walls of Bedroom 1,
+  Bedroom 2, and Kitchen, as visible in the screenshots.
 
-## Blockout coordinates and dimensions
+## Measurements and unconfirmed geometry
 
-The current coordinate values are a proportional reconstruction for a walkable preview—not measurements:
+- Living Room: 8 m × 4 m (user-corrected sketch estimate, not tape-measured).
+- Bedroom 1: 6 m × 4 m (user-corrected sketch estimate, not tape-measured).
+- Bedroom 2: 2.5 m × 2 m (sketch estimate, not tape-measured).
+- Kitchen: 3 m on one side only; other dimension remains unknown. The 3D view
+  gives relative shape but no scale.
+- Shower and Main Bathroom: 2 m width each per the sketch; depths unknown.
+- Hallway extents, exact wall offsets, room proportions, ceiling heights, and
+  opening widths/heights are not measured. Keep unknown values `null`; any
+  temporary geometry used to make the UE blockout walkable must be labeled as an
+  estimate and shown for approval.
+- User-selected Shower doorway width is 1.2 m for a draft blockout; not measured.
 
-- Living Room polygon: `[[0,0],[8,0],[8,3.2],[7.2,4],[0,4]]`. The short diagonal `(8,3.2) → (7.2,4)` carries its sole arch. Its 8 m × 4 m dimensions are user-confirmed sketch estimates.
-- Bedroom 1: x 0–6, z 4–8; 6 m × 4 m user-confirmed sketch estimates.
-- Hallway: central stepped polygon in the layout JSON. Its extents/offsets are inferred from the screenshot and remain estimates.
-- Bedroom 2: x 6–8.5, z 6–8; 2.5 m × 2 m user-confirmed estimates.
-- Kitchen: x 8.5–11.5, z 4–8. Its sketch labels one 3 m side; the 4 m north-south extent is an unmeasured blockout estimate based on the screenshot.
-- Shower: x 9.5–11.5, z 0–1.5. The 2 m width is sketch-derived; 1.5 m depth is a provisional blockout estimate.
-- Main Bathroom: x 9.5–11.5, z 1.5–4. The 2 m width is sketch-derived; 2.5 m depth is a provisional blockout estimate.
-- Shower doorway: 1.2 m by user selection; not a measured dimension. Other door/window widths and precise offsets are provisional.
+## Opening rules
 
-## Openings
+- Entrance opens into the Hallway from the north side.
+- Living Room has **one and only one** Hallway opening, in its short southeast
+  oblique wall segment.
+- Bedroom 1 is open to the Hallway (no door leaf).
+- Bedroom 2 has the grey door on its Hallway side.
+- Kitchen opens directly to the Hallway with no door leaf.
+- Shower and Bathroom have separate Hallway doors; Shower is north, Bathroom
+  south.
 
-- North exterior edge: apartment entrance door into the Hallway.
-- Living Room: exactly one entrance arch, in the short oblique southeast wall segment; no other Living Room doorway.
-- Bedroom 1: open doorway on its east wall, no door leaf.
-- Bedroom 2: grey door on its north wall.
-- Kitchen: open doorway on its north side from the Hallway, no door leaf.
-- Shower and Bathroom: separate west-side light-wood doors; Shower north, Bathroom directly south.
+## Modeling constraints
 
-## User-confirmed constraints retained
-
-- Bedroom 1 is the pink room; the grey door identifies Bedroom 2.
-- Living Room and Bedroom 1 are 4 m wide in the sketch; these are estimates, not tape measurements.
-- Kitchen has no door leaf and opens directly to the Hallway.
-- Shower is north/top; Main Bathroom is below/south.
-- Sketch dimensions are room dimensions, not window dimensions.
-- People in reference photos are static scene dressing, not animated/playable characters.
-- Photographs remain the source of truth for room interiors and furnishings; undocumented rooms remain empty blockout.
-
-## Remaining review
-
-Please compare the rebuilt live preview with the five saved screenshots. Exact room dimensions and opening offsets still need tape measurement where possible. Phase 2 approval remains pending.
+- Do not copy the archived prototype's wall coordinates as authoritative.
+- Build an architecture-only UE blockout from the screenshots, then compare a
+  UE top view and angled captures with all five references.
+- Get user approval before furniture or detailed modeling.
+- Preserve photo-based interior/material decisions for later room modeling.

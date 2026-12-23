@@ -6,8 +6,8 @@ Single source of truth for received references and unresolved information. **Not
 
 | Area | Photos / references | Dimensions | Status |
 |---|---|---|---|
-| Entrance + Hallway | 9 entrance photos, 6 hallway/entrance views, panorama, walkthrough video | Unknown; blockout only | Batch 1 received; v6 geometry rebuilt from 3D screenshots, approval pending |
-| Living Room | 9 photos, panorama, walkthrough video | 8 m × 4 m, sketch estimate | Furnished first pass; mostly rectangular outline with southeast oblique entry per 3D reference |
+| Entrance + Hallway | 9 entrance photos, 6 hallway/entrance views, panorama, walkthrough video | Unknown | References retained; UE blockout not started |
+| Living Room | 9 photos, panorama, walkthrough video | 8 m × 4 m, sketch estimate | UE modeling not started; old prototype furnishing archived |
 | Bedroom 1 | None | 6 m × 4 m, sketch estimate | Awaiting Batch 2 |
 | Bedroom 2 | None | 2.5 m × 2 m, sketch estimate | Awaiting Batch 3 |
 | Kitchen | None | 3 m on one side only; estimate | Awaiting Batch 4 |
@@ -16,13 +16,13 @@ Single source of truth for received references and unresolved information. **Not
 
 ## Controlling floor plan / 3D reference
 
-The controlling spatial references are `references/floor-plan/APARTMENT-3D-01-TOP.jpg` and angled cross-checks `APARTMENT-3D-02-ANGLE.jpg` through `APARTMENT-3D-05-ANGLE.jpg`. `docs/FLOOR_PLAN_TRANSCRIPTION.md` and `data/apartment-layout.json` contain the v6 reconstruction. The reference shows Living Room northwest; Bedroom 1 directly south; Bedroom 2 south-central; Kitchen east of Bedroom 2 and directly below the wet rooms; Shower north of Bathroom; and a stepped central Hallway. The Living Room is mostly rectangular, with a short oblique southeast entry segment and exactly one opening in that segment. Entrance is at the north end of the Hallway, not a separately enclosed foyer. The markdown `APARTMENT-IN-3D-ROOM-LIST.md` confirms names only. Dimensions and screenshot-derived offsets remain estimates pending tape checks/user review.
+The controlling spatial references are `references/floor-plan/APARTMENT-3D-01-TOP.jpg` and angled cross-checks `APARTMENT-3D-02-ANGLE.jpg` through `APARTMENT-3D-05-ANGLE.jpg`. `docs/FLOOR_PLAN_TRANSCRIPTION.md` transcribes the references; `data/apartment-layout.json` contains only the archived, unapproved v6 prototype draft—not an approved UE layout. The reference shows Living Room northwest; Bedroom 1 directly south; Bedroom 2 south-central; Kitchen east of Bedroom 2 and directly below the wet rooms; Shower north of Bathroom; and a stepped central Hallway. The Living Room is mostly rectangular, with a short oblique southeast entry segment and exactly one opening in that segment. Entrance is at the north end of the Hallway, not a separately enclosed foyer. The markdown `APARTMENT-IN-3D-ROOM-LIST.md` confirms names only. Dimensions and screenshot-derived offsets remain estimates pending tape checks/user review.
 
 ## Batch log
 
 | Batch | Content | Status |
 |---|---|---|
-| 1 | Entrance + Living Room, walkthrough video, floor plan, panorama | Received 2026-12-22; blockout topology rebuilt from 3D screenshots |
+| 1 | Entrance + Living Room, walkthrough video, floor plan, panorama + 3D screenshots | Received; references retained; UE blockout not started |
 | 2 | Bedroom 1 | Awaiting |
 | 3 | Bedroom 2 | Awaiting |
 | 4 | Kitchen | Awaiting |
@@ -39,7 +39,7 @@ The controlling spatial references are `references/floor-plan/APARTMENT-3D-01-TO
 
 - **Observed:** long room, beige marble-effect tile, cream walls, recessed lights and stepped/tray ceiling; one window on the west wall with London/bus print curtain; AC beside it; red mattress at window end, blue floor mattresses, coffee table, TV on white-cloth folding table, desk/laptop/black office chair, grey-covered sofa, heater, projector, exposed cables.
 - **3D reference:** northwest; estimated 8 m × 4 m. Mostly rectangular; the east wall is straight for most of its run and turns into a short southeast oblique segment containing the sole entrance arch. One west-wall window.
-- **Modeled:** first-pass furniture from Batch 1 photos. All furnishing positions are estimates and require review against the live preview.
+- **Archived prototype:** first-pass furniture from Batch 1 photos; not migrated to Unreal. All furnishing positions remain estimates.
 - **Open:** tape dimensions, ceiling height, window size/sill, precise boundary/opening offsets.
 
 ## Bedroom 1

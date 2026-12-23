@@ -2,13 +2,13 @@
 // Run: npm test
 import { readFileSync } from 'node:fs';
 
-const data = JSON.parse(readFileSync('data/apartment-layout.json', 'utf8'));
+const data = JSON.parse(readFileSync(new URL('../../../data/apartment-layout.json', import.meta.url), 'utf8'));
 const plan = data.blockout;
 let failures = 0;
 const check = (cond, msg) => { console.log(`${cond ? 'PASS' : 'FAIL'}  ${msg}`); if (!cond) failures++; };
 
 check(!!plan, 'blockout section present');
-check(plan.status.includes('v6'), 'blockout identifies rebuilt 3D-reference plan v6');
+check(plan.status.includes('archived-prototype'), 'layout data is explicitly marked as archived prototype geometry');
 const rooms = new Map(plan.rooms.map((r) => [r.id, r]));
 check(rooms.size === 7, `7 rooms defined (got ${rooms.size})`);
 for (const r of plan.rooms) check(r.poly ? r.poly.length >= 3 : r.x1 > r.x0 && r.z1 > r.z0, `${r.id} has positive area`);

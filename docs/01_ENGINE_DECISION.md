@@ -8,7 +8,7 @@ The final Level 01 apartment is intended to be a modular Unreal project, targeti
 
 ## Current implementation status
 
-The repository currently contains a **Three.js/Vite browser prototype**, not an Unreal project. It remains useful as a temporary layout-review tool and as a data-driven reference, but it is not the selected delivery engine and must not be described as the final build. The current workspace has no Unreal Engine editor/build toolchain, so Unreal scenes, native builds, and Android packaging cannot be compiled or verified here. UE implementation and validation require an Unreal-capable machine/editor.
+The previous Three.js/Vite browser prototype has been archived under `archive/threejs-prototype/`. It is not the active project or selected delivery engine. No Unreal `.uproject` exists yet; `unreal/` currently contains setup/specification documents only. The workspace has no Unreal Engine editor/build toolchain, so UE scenes, native builds, and Android packaging cannot be created, compiled, or verified here. UE implementation and validation require an Unreal-capable machine/editor.
 
 The apartment layout in `data/apartment-layout.json`, user photographs, measurements, and the saved 3D plan screenshots remain engine-independent source data. Preserve them during migration; do not treat the prototype's implementation choices as authority where they differ from the references.
 

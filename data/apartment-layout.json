@@ -2,7 +2,7 @@
   "$schema": "./apartment-layout.schema.json",
   "project": "MY REAL HOME — Level 01",
   "version": "0.1.0-phase2-v6-3d-reference",
-  "status": "phase-2-v6-layout-awaiting-user-approval",
+  "status": "reference-draft-from-archived-prototype-not-approved-for-UE5",
   "units": "metres",
   "coordinateSystem": {
     "note": "Blockout v6 uses the user-provided 3D top view (`references/floor-plan/APARTMENT-3D-01-TOP.jpg`) with angled screenshots as cross-checks. Origin NW Living Room; x east, z south, y up. Screenshot-derived offsets are blockout estimates; unknown measured dimensions remain null.",
@@ -50,7 +50,7 @@
       }
     },
     "notes": "Every null below means UNKNOWN — not zero, not a default. Values are filled only from photographs, measurements, and the latest user-provided floor plan; inferred blockout coordinates are labeled estimates. The 3D reference screenshots are cataloged under references/floor-plan/APARTMENT-3D-*.jpg and govern topology; the attached Markdown file governs room names only.",
-    "floorPlanStatus": "Rebuilt as Phase 2 v6 from user 3D top/angle screenshots; dimensions remain estimates, tape check pending.",
+    "floorPlanStatus": "Retained v6 prototype data is an unapproved draft only. Rebuild and verify the Unreal blockout from the saved 3D screenshots.",
     "peopleAsObjects": true,
     "peopleNote": "User decision 2026-12-22: people appearing in reference photos are represented as static objects (scene dressing, same positions/poses as photos) — not playable characters, no animation."
   },
@@ -370,7 +370,7 @@
     }
   ],
   "blockout": {
-    "status": "phase-2-v6-rebuilt-from-apartment-3d-reference-estimates",
+    "status": "archived-prototype-geometry-not-for-UE-import",
     "coordinateSystem": {
       "origin": "NW corner of Living Room",
       "x": "east (metres)",
@@ -386,7 +386,7 @@
     "windowWidth": 1.4,
     "windowHeight": 1.4,
     "windowSill": 0.9,
-    "notes": "v6 rebuilt from user-provided 3D screenshots. Top-view room order: Living Room northwest; Bedroom 1 directly south; Bedroom 2 south-central; Kitchen east of Bedroom 2 and directly below the wet rooms; Shower north of Bathroom; Entrance opens into the central stepped Hallway. The Living Room is mostly rectangular; its east wall is straight for the north/long section and turns into a short oblique southeast corner segment containing its one and only entry arch. Hallway is a stepped central connector; Bedroom 1 and Kitchen use doorless openings; Bedroom 2 has grey door; Shower and Bathroom have separate west-side doors. Living Room window on west wall; windows along south walls of Bedroom 1, Bedroom 2, Kitchen. Known room sizes remain sketch estimates; unlabeled extents and wall offsets are provisional blockout estimates only. Shower doorway 1.2m is user-selected. Tape-measured dimensions remain pending.",
+    "notes": "Historical geometry from the archived Three.js prototype; do not import as final UE geometry. Rebuild room outlines and openings from references/floor-plan/APARTMENT-3D-01-TOP.jpg and its angled views. Values not explicitly measured remain provisional estimates or null.",
     "rooms": [
       {
         "id": "living-room",
