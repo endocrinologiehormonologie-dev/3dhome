@@ -1,19 +1,21 @@
 # PROJECT STATUS
 
 **Project:** MY REAL HOME — Level 01 (first-person 3D apartment exploration)
-**Current phase:** 3 — Environment Modeling (Entrance + Living Room furnished)
-**Status:** Phase 2 v6 rebuilt from the user-provided 3D top/angle screenshots; user review pending. Phase 3 first-pass furniture remains only in Entrance/Hallway and Living Room. Other rooms stay empty blockout until photos arrive.
+**Selected target engine:** Unreal Engine 5 (user-selected)
+**Current phase:** Phase 2 blockout review / Unreal migration not started
+**Status:** The v6 topology is available in a temporary Three.js browser prototype and awaits user review. The final project target is Unreal Engine 5; its project, room geometry, and builds have not yet been implemented or tested. Existing Entrance/Hallway and Living Room furniture is prototype-only.
 
 ## Blockers
 
-- Phase 2 v6 topology rebuilt from the five user 3D screenshots; user review pending. All unmeasured dimensions remain estimates.
-- Dimensions are user-confirmed **estimates**, not measurements; tape checks and ceiling heights remain pending.
+- Unreal Engine 5 editor/build toolchain is not available in this workspace; UE migration and platform builds are not started.
+- Phase 2 v6 topology is represented in the temporary Three.js preview and awaits user review. All unmeasured dimensions remain estimates.
+- Tape checks and ceiling heights remain pending.
 
 ## Decisions log
 
 | Date | Decision | Reason |
 |---|---|---|
-| 2026-12-22 | Primary engine: **Three.js, browser-first** | Only engine buildable/previewable in this workspace; one codebase for Windows PC + Android touch; PBR/shadows supported; layout kept as portable JSON data. See `docs/01_ENGINE_DECISION.md`. |
+| 2026-12-22 | Target engine: **Unreal Engine 5** | User-selected. Windows PC primary, Android secondary. The existing Three.js app remains a temporary browser prototype only; Unreal migration is not implemented. See `docs/01_ENGINE_DECISION.md`. |
 | 2026-12-22 | No placeholder/invented geometry | Master brief rules 1–3: photographs are the source of truth; missing data stays `null`. |
 | 2026-12-22 | Photo naming convention adopted | `ROOM-YYYYMMDD-ANGLE-##.jpg` — see `docs/02_PHOTO_GUIDE.md`. |
 | 2026-12-22 | Bedroom 1 = pink room (open door); grey door = Bedroom 2 | User-confirmed from Batch 1 photos. |
@@ -28,7 +30,8 @@
 ## Phase checklist
 
 ### Phase 1 — Information Collection
-- [x] Engine selected and documented
+- [x] Unreal Engine 5 selected and documented
+- [ ] Unreal project skeleton created (requires UE5 editor/build toolchain)
 - [x] Photo guide, measurement guide, floor-plan request written
 - [x] Room-by-room reference catalog created
 - [x] Layout data schema created (all dimensions `null`)
@@ -39,14 +42,15 @@
 - [x] Shower is north / Bathroom south per 3D reference
 
 ### Phase 2 — Architectural Blockout
-- [x] Initial blockout built and shown in live preview
-- [x] v6 topology, openings, and spawn rebuilt from user 3D screenshots (unmeasured dimensions ESTIMATED)
-- [ ] User review / approval of v6 blockout against the 3D screenshots
-- [ ] Validate room reachability and opening positions in live preview
+- [x] Temporary Three.js prototype blockout rebuilt from user 3D screenshots (unmeasured dimensions ESTIMATED)
+- [ ] User review / approval of v6 topology against the 3D screenshots
+- [ ] Recreate approved blockout in Unreal Engine 5
+- [ ] Validate room reachability and openings in the UE5 build
 
 ### Phase 3 — Environment Modeling
-- [x] Entrance/Hallway + Living Room furnished from Batch 1 photos
-- [ ] Bedroom 1, Bedroom 2, Kitchen, Bathrooms furnished (awaiting photo batches)
+- [x] Entrance/Hallway + Living Room first-pass furnishing exists in the Three.js prototype only
+- [ ] Migrate/redo furnishing in UE5 from Batch 1 references after blockout approval
+- [ ] Bedroom 1, Bedroom 2, Kitchen, Bathrooms furnished in UE5 (awaiting photo batches)
 
 ### Phases 4–8
 Not started. Do not skip ahead: each phase depends on the previous one's approval/data.

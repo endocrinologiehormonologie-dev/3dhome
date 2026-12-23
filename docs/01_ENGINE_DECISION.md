@@ -2,60 +2,31 @@
 
 ## Decision
 
-**Primary engine for Level 01: Three.js (WebGL, WebGPU-ready), browser-first.**
+**Selected target engine: Unreal Engine 5.** The user selected Unreal Engine 5 on 2026-12-22.
 
-The apartment is built as data-driven Three.js modules (one module per room,
-shared materials/lighting systems), with the layout stored in
-`data/apartment-layout.json`. The same data model is portable to Unreal Engine 5
-or Unity later; the survey work (photos, measurements, layout) is engine-independent
-and will not be wasted.
+The final Level 01 apartment is intended to be a modular Unreal project, targeting Windows PC first and Android second. Rooms, walls, openings, materials, and gameplay systems should be implemented with reusable UE components/Blueprints and engine-native lighting, collision, input, and packaging.
 
-## Options evaluated
+## Current implementation status
 
-### Option A — Unreal Engine 5
-Strengths: best-in-class realistic environments (Lumen, Nanite), excellent
-first-person tooling, strong PC visuals.
-Limitations here: no UE installation/license/build toolchain in this workspace;
-cannot be previewed live in this environment; Windows `.exe` and Android APK
-packaging would require external machines and engine installs. Choosing UE now
-would mean promising a build pipeline that cannot be executed or verified here.
+The repository currently contains a **Three.js/Vite browser prototype**, not an Unreal project. It remains useful as a temporary layout-review tool and as a data-driven reference, but it is not the selected delivery engine and must not be described as the final build. The current workspace has no Unreal Engine editor/build toolchain, so Unreal scenes, native builds, and Android packaging cannot be compiled or verified here. UE implementation and validation require an Unreal-capable machine/editor.
 
-### Option B — Unity (URP/HDRP)
-Strengths: mature, cross-platform (Windows + Android), good PBR pipeline.
-Limitations here: same toolchain problem as UE — no Unity install, no verified
-build pipeline in this workspace, and HDRP on Android would need careful
-profiling. Unity remains a legitimate future port target.
+The apartment layout in `data/apartment-layout.json`, user photographs, measurements, and the saved 3D plan screenshots remain engine-independent source data. Preserve them during migration; do not treat the prototype's implementation choices as authority where they differ from the references.
 
-### Option C — Three.js / WebGL (chosen)
-Strengths:
-- Buildable, runnable, and *previewable live* in this workspace today.
-- One codebase serves Windows PC (mouse + keyboard, High/Ultra presets) and
-  Android (touch joystick + look controls, Medium/Low presets) — the mobile
-  layer required by the brief, without a second engine.
-- PBR materials, physically-based lights, shadow mapping, glass/transparency,
-  and post-processing are all supported.
-- Layout stored as JSON data, rooms as independent modules — exactly the
-  modular, expandable architecture the brief requires.
-Limitations (stated honestly):
-- Not a native `.exe`/APK out of the box. Phase 8 packaging options:
-  **PWA** (installable, offline-capable — simplest), **Capacitor** (wraps the
-  web build in a real Android APK), or **Electron** (Windows desktop shell).
-  The decision is deferred until the scene is locked, because it does not
-  affect any gameplay or modeling work.
-- AAA global illumination (Lumen-class) is not available; realistic daylight
-  and indoor lighting will be achieved with shadow-casting directional +
-  point lights, light probes/ambient control, and tone mapping instead.
+## Unreal target requirements
 
-## Platform policy
+- **Windows PC first:** first-person keyboard/mouse, walk/free-fly modes, collision, interaction prompts, settings, and quality presets.
+- **Android second:** same rooms and interactions with touch movement/look controls and a device-appropriate quality preset.
+- Modular room/architecture construction so future levels can extend the project without breaking Level 01.
+- Use UE-native materials, lighting, collision, input, and packaging. Confirm the exact UE5 minor version and Android device targets when the Unreal project is started.
+- Keep unknown dimensions unknown; label screenshot-derived offsets as estimates and replace them only with measurements or user-confirmed references.
 
-- **Windows PC first**: full keyboard/mouse, sprint, jump (if enabled),
-  High/Ultra presets, unrestricted window sizes.
-- **Android second**: identical scene, touch controls (left joystick, right-side
-  look, mode/pause buttons), Medium preset by default. No feature is removed
-  from the scene for mobile — only resolution/shadow settings scale.
+## Other options
 
-## Consequence
+- **Unity:** not selected.
+- **Three.js/WebGL:** not selected as the final engine; retained only as the existing browser-based layout prototype until an Unreal project is available.
 
-Phase 1 is engine-independent. When photographs and measurements arrive, Phase 2
-builds the blockout directly from `data/apartment-layout.json` — no re-survey
-needed if we later port to Unreal/Unity.
+## Consequences / next steps
+
+1. Keep the present prototype available for previewing and correcting the topology.
+2. After the blockout is approved, create an Unreal Engine 5 project and migrate the validated room layout into modular UE geometry.
+3. Re-test movement, collision, interactions, Windows packaging, and Android packaging in the Unreal editor/device toolchain. Do not claim these UE deliverables work until they have actually been built and tested.

@@ -8,17 +8,15 @@ remain estimates, not tape measurements.
 
 ## Engine decision (summary)
 
-**Primary engine for Level 01: Three.js (WebGL, WebGPU-ready), browser-first.**
+**Selected target engine: Unreal Engine 5** (user-selected). Windows PC is primary;
+Android is secondary. See [`docs/01_ENGINE_DECISION.md`](docs/01_ENGINE_DECISION.md)
+for the migration plan and current limitations.
 
-See [`docs/01_ENGINE_DECISION.md`](docs/01_ENGINE_DECISION.md) for the full reasoning.
-In short: it is the only option that can be built, previewed, and tested *right now*
-in this workspace, runs natively on Windows PC and Android (touch) from the same
-codebase, supports PBR materials / shadows / physical lights, and lets the layout
-live in plain data (`data/apartment-layout.json`) so it can be ported to
-Unreal Engine 5 or Unity later without redoing the survey work.
-
-PC quality is prioritised (High/Ultra presets, full shadows, PBR); Android gets the
-same scene with a touch control layer and lower presets — not a reduced scene.
+The current live browser preview is still a **Three.js/Vite prototype** used only
+for blockout review. It is not an Unreal build. This workspace has no Unreal editor
+or build toolchain, so native UE scenes/builds and Android packaging have not yet
+been implemented or verified. The JSON layout and reference photos/screenshots
+remain engine-independent and will be carried into the Unreal project.
 
 ## Next steps
 
@@ -68,7 +66,7 @@ Track progress in [`docs/05_REFERENCE_CATALOG.md`](docs/05_REFERENCE_CATALOG.md)
 |---|---|---|
 | 1 | Information collection | Batch 1 logged; tape measurements still pending |
 | 2 | Architectural blockout | **v6 rebuilt from user 3D screenshots — awaiting review** |
-| 3 | Environment modeling | Entrance/Hallway + Living Room first pass built; remaining rooms await photos and blockout re-approval |
+| 3 | Environment modeling | Entrance/Hallway + Living Room first pass exists in temporary Three.js prototype only; UE5 migration awaits blockout approval and photo batches |
 | 4 | Materials & lighting | Not started |
 | 5 | Gameplay (Walk / Free-Fly) | Not started |
 | 6 | User interface | Not started |
