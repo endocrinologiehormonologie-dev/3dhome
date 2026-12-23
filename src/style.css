@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #dfe5ea;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#app,
+#app canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  color: #fff;
+}
+
+.panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  max-width: 320px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(10, 14, 20, 0.78);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.panel h1 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+.panel h1 span {
+  color: #9ec5ff;
+  font-weight: 400;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #a85d00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+#room-label {
+  margin-top: 14px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#mode-label {
+  margin-top: 4px;
+  color: #9ec5ff;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.controls {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.controls button {
+  min-width: 150px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #2d6cdf;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #1f56bd;
+}
+
+#help {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: rgba(10, 14, 20, 0.72);
+  color: #e8edf3;
+  font-size: 12px;
+  text-align: center;
+}
+
+#crosshair {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  display: none;
+  width: 8px;
+  height: 8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+body.first-person #crosshair {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .panel {
+    max-width: 220px;
+    padding: 10px 12px;
+  }
+
+  .panel h1 {
+    font-size: 14px;
+  }
+
+  #room-label {
+    font-size: 18px;
+  }
+
+  .controls button {
+    min-width: 120px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  #help {
+    font-size: 10px;
+  }
+}

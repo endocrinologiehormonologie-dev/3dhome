@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Real Home — Quick 3D Blockout</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <section class="panel">
+        <h1>MY REAL HOME <span>LEVEL 01</span></h1>
+        <div class="badge">QUICK BLOCKOUT • NOT TO SCALE</div>
+        <div id="room-label">Overview</div>
+        <div id="mode-label">OVERVIEW</div>
+      </section>
+      <nav class="controls" aria-label="Preview controls">
+        <button id="btn-explore" type="button">Start exploring</button>
+        <button id="btn-overview" type="button">Overview</button>
+        <button id="btn-mode" type="button">Walk / Fly</button>
+        <button id="btn-reset" type="button">Reset view</button>
+      </nav>
+      <div id="help">
+        Click to look • WASD / arrows move • Mouse look • Shift sprint • F walk/fly •
+        Space / Ctrl up/down in fly • O overview • Esc release cursor
+      </div>
+    </div>
+    <div id="crosshair" aria-hidden="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
